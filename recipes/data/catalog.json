@@ -1,0 +1,5375 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "card-60c8114d62a5",
+      "title": "Hungarian Chicken",
+      "category": "Chicken",
+      "scanIds": [
+        "60c8114d62a5",
+        "dbd47fc595d1"
+      ],
+      "rotations": {
+        "60c8114d62a5": 0,
+        "dbd47fc595d1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ead15103fe10",
+      "title": "Homemade Kahlua — Mary Sims",
+      "category": "Beverages",
+      "scanIds": [
+        "ead15103fe10",
+        "04f741753a2c"
+      ],
+      "rotations": {
+        "ead15103fe10": 0,
+        "04f741753a2c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bac32093ece7",
+      "title": "Golden Glow Pickles",
+      "category": "Misc",
+      "scanIds": [
+        "bac32093ece7"
+      ],
+      "rotations": {
+        "bac32093ece7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3ca59ca9145b",
+      "title": "Homemade Kahlua — Kathy Corvin",
+      "category": "Beverages",
+      "scanIds": [
+        "3ca59ca9145b",
+        "2eb4d0a93db8"
+      ],
+      "rotations": {
+        "3ca59ca9145b": 0,
+        "2eb4d0a93db8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2e22d61c6097",
+      "title": "Sweet & Spicy Ham Steak",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "2e22d61c6097",
+        "8d03264911fb"
+      ],
+      "rotations": {
+        "2e22d61c6097": 0,
+        "8d03264911fb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6a4bdcba2add",
+      "title": "Christian Brothers Eggnog",
+      "category": "Beverages",
+      "scanIds": [
+        "6a4bdcba2add",
+        "13520e48597c"
+      ],
+      "rotations": {
+        "6a4bdcba2add": 0,
+        "13520e48597c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-016353325fa4",
+      "title": "Pumpkin Bread — typed card",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "016353325fa4"
+      ],
+      "rotations": {
+        "016353325fa4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-afe355f93cd4",
+      "title": "Pumpkin Bread — handwritten card",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "afe355f93cd4"
+      ],
+      "rotations": {
+        "afe355f93cd4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a8cf9df2f4df",
+      "title": "Quiche with Asparagus & Mushrooms",
+      "category": "Quiche",
+      "scanIds": [
+        "a8cf9df2f4df",
+        "d88f2985065f"
+      ],
+      "rotations": {
+        "a8cf9df2f4df": 0,
+        "d88f2985065f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6b61556a983d",
+      "title": "Cold Collection — kitchen notes",
+      "category": "Misc",
+      "scanIds": [
+        "6b61556a983d"
+      ],
+      "rotations": {
+        "6b61556a983d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-84ad30c0017a",
+      "title": "Chili",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "84ad30c0017a"
+      ],
+      "rotations": {
+        "84ad30c0017a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-68ba6d8fe56f",
+      "title": "Cream Puffs",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "68ba6d8fe56f",
+        "08c5b079e075"
+      ],
+      "rotations": {
+        "68ba6d8fe56f": 0,
+        "08c5b079e075": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0fc83a26cb53",
+      "title": "Speedy Tuna-Noodle Casserole",
+      "category": "Quick Meals",
+      "scanIds": [
+        "0fc83a26cb53",
+        "bf88140b8efd"
+      ],
+      "rotations": {
+        "0fc83a26cb53": 0,
+        "bf88140b8efd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-580a42439c0a",
+      "title": "Kahlua Trifle",
+      "category": "Puddings",
+      "scanIds": [
+        "580a42439c0a",
+        "b524d24320a3"
+      ],
+      "rotations": {
+        "580a42439c0a": 0,
+        "b524d24320a3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d7be6d41af39",
+      "title": "Chocolate Eye Bars",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "d7be6d41af39",
+        "6ff449e584e1"
+      ],
+      "rotations": {
+        "d7be6d41af39": 0,
+        "6ff449e584e1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b4c6bbc1b4bd",
+      "title": "Hungarian Goulash",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "b4c6bbc1b4bd",
+        "eb02559e43e9"
+      ],
+      "rotations": {
+        "b4c6bbc1b4bd": 0,
+        "eb02559e43e9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1f0ac99add27",
+      "title": "Chicken Pot Pie",
+      "category": "Chicken",
+      "scanIds": [
+        "1f0ac99add27"
+      ],
+      "rotations": {
+        "1f0ac99add27": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b59d9fe0dc95",
+      "title": "Macaroni Salad",
+      "category": "Salads",
+      "scanIds": [
+        "b59d9fe0dc95"
+      ],
+      "rotations": {
+        "b59d9fe0dc95": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-90d4a15dc5b2",
+      "title": "Beef & Barley Stew",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "90d4a15dc5b2",
+        "0a064ac6e819"
+      ],
+      "rotations": {
+        "90d4a15dc5b2": 0,
+        "0a064ac6e819": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5daf6b2e3013",
+      "title": "Easy Chicken Cacciatore",
+      "category": "Chicken",
+      "scanIds": [
+        "5daf6b2e3013",
+        "ad3d30300818"
+      ],
+      "rotations": {
+        "5daf6b2e3013": 0,
+        "ad3d30300818": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-045199fe8e2a",
+      "title": "Apple Crunch",
+      "category": "Pies",
+      "scanIds": [
+        "045199fe8e2a"
+      ],
+      "rotations": {
+        "045199fe8e2a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2bc2eae66d3c",
+      "title": "Apple Crisp — Betty Crocker",
+      "category": "Pies",
+      "scanIds": [
+        "2bc2eae66d3c"
+      ],
+      "rotations": {
+        "2bc2eae66d3c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bd8e83a79470",
+      "title": "Apple Crisp — sugar-free variation",
+      "category": "Pies",
+      "scanIds": [
+        "bd8e83a79470"
+      ],
+      "rotations": {
+        "bd8e83a79470": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-720600c8afa6",
+      "title": "Sausage Stuffing",
+      "category": "Misc",
+      "scanIds": [
+        "720600c8afa6",
+        "4fc24d869506"
+      ],
+      "rotations": {
+        "720600c8afa6": 0,
+        "4fc24d869506": 90
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e03410a125f7",
+      "title": "Slow Cooker Creamy Chicken Italiano",
+      "category": "Chicken",
+      "scanIds": [
+        "e03410a125f7"
+      ],
+      "rotations": {
+        "e03410a125f7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-47abd29ff773",
+      "title": "Chicken & Broccoli Casserole",
+      "category": "Chicken",
+      "scanIds": [
+        "47abd29ff773",
+        "0ee1d5b3ac9f"
+      ],
+      "rotations": {
+        "47abd29ff773": 0,
+        "0ee1d5b3ac9f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-18a21aa7c0e4",
+      "title": "Chocolate Blender Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "18a21aa7c0e4",
+        "44c8f75759eb"
+      ],
+      "rotations": {
+        "18a21aa7c0e4": 0,
+        "44c8f75759eb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1011f606ec6c",
+      "title": "Chinese-Style Chicken Wings",
+      "category": "Chicken",
+      "scanIds": [
+        "1011f606ec6c",
+        "2f9c3a3f2584"
+      ],
+      "rotations": {
+        "1011f606ec6c": 0,
+        "2f9c3a3f2584": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c7a95c137abb",
+      "title": "Quick Recipe Chart",
+      "category": "Equivalents",
+      "scanIds": [
+        "c7a95c137abb"
+      ],
+      "rotations": {
+        "c7a95c137abb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-fe714db0c811",
+      "title": "Orange Banana Smoothie & Banana Latte",
+      "category": "Beverages",
+      "scanIds": [
+        "fe714db0c811"
+      ],
+      "rotations": {
+        "fe714db0c811": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-65703d8c4657",
+      "title": "Applesauce-Raisin Drops",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "65703d8c4657"
+      ],
+      "rotations": {
+        "65703d8c4657": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bed100a5492a",
+      "title": "Applesauce-Raisin Drops — second clipping",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "bed100a5492a"
+      ],
+      "rotations": {
+        "bed100a5492a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d595fbce3596",
+      "title": "Cocoa-Almond Biscotti",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "d595fbce3596",
+        "8d448d7824a1"
+      ],
+      "rotations": {
+        "d595fbce3596": 0,
+        "8d448d7824a1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a55f8f2668e1",
+      "title": "Anise Biscotti",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "a55f8f2668e1",
+        "0096254d63f2"
+      ],
+      "rotations": {
+        "a55f8f2668e1": 0,
+        "0096254d63f2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1ef0a4489f97",
+      "title": "Italian Cookies",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "1ef0a4489f97",
+        "43ca7950cb8d"
+      ],
+      "rotations": {
+        "1ef0a4489f97": 0,
+        "43ca7950cb8d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c2106ce5cbe3",
+      "title": "Spritz Cookies",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "c2106ce5cbe3",
+        "419531b77968"
+      ],
+      "rotations": {
+        "c2106ce5cbe3": 0,
+        "419531b77968": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a7b5ce53fa3c",
+      "title": "Brownies",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "a7b5ce53fa3c",
+        "f343196525d6"
+      ],
+      "rotations": {
+        "a7b5ce53fa3c": 0,
+        "f343196525d6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6a765dca75e1",
+      "title": "Oatmeal Carrot Bar Cookies",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "6a765dca75e1",
+        "47ee242b7ab6"
+      ],
+      "rotations": {
+        "6a765dca75e1": 0,
+        "47ee242b7ab6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-fbbf1c4b3b21",
+      "title": "Date Cake Squares",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "fbbf1c4b3b21",
+        "24275d9617ef"
+      ],
+      "rotations": {
+        "fbbf1c4b3b21": 0,
+        "24275d9617ef": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-758d47405459",
+      "title": "Apple Raisin Bars",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "758d47405459"
+      ],
+      "rotations": {
+        "758d47405459": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-066b7beedf2a",
+      "title": "Congo Bars",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "066b7beedf2a"
+      ],
+      "rotations": {
+        "066b7beedf2a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5893e6362091",
+      "title": "Anise Toast",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "5893e6362091",
+        "b599a28f8ea2"
+      ],
+      "rotations": {
+        "5893e6362091": 0,
+        "b599a28f8ea2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-127a0c4c2919",
+      "title": "Cowboy Cookies",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "127a0c4c2919",
+        "f2c16e5deecd"
+      ],
+      "rotations": {
+        "127a0c4c2919": 0,
+        "f2c16e5deecd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5e989cf45d97",
+      "title": "Black & White Bars",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "5e989cf45d97",
+        "b2d9d6352394"
+      ],
+      "rotations": {
+        "5e989cf45d97": 0,
+        "b2d9d6352394": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-876f3ffa56d2",
+      "title": "Seven-Layer Cookies",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "876f3ffa56d2"
+      ],
+      "rotations": {
+        "876f3ffa56d2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e6ca665fa1a5",
+      "title": "Pizzelle",
+      "category": "Bars & Cookies",
+      "scanIds": [
+        "e6ca665fa1a5",
+        "5ce13a50c82f"
+      ],
+      "rotations": {
+        "e6ca665fa1a5": 0,
+        "5ce13a50c82f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-35200c14d55f",
+      "title": "Skillet Ham & Vegetables au Gratin",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "35200c14d55f"
+      ],
+      "rotations": {
+        "35200c14d55f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6431855866be",
+      "title": "Leftover Ham & Swedish Ham-Potato Pie",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "6431855866be",
+        "9f5ea4e28e3c"
+      ],
+      "rotations": {
+        "6431855866be": 0,
+        "9f5ea4e28e3c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d107d608bba4",
+      "title": "Ham & Green Beans",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "d107d608bba4"
+      ],
+      "rotations": {
+        "d107d608bba4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-66a56d6c4ba8",
+      "title": "Hawaiian Supper",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "66a56d6c4ba8",
+        "7532358627e8"
+      ],
+      "rotations": {
+        "66a56d6c4ba8": 0,
+        "7532358627e8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7c9e7a99f97d",
+      "title": "Chop Suey / Chow Mein",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "7c9e7a99f97d",
+        "c7a47961f9b0"
+      ],
+      "rotations": {
+        "7c9e7a99f97d": 0,
+        "c7a47961f9b0": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6e486176dc40",
+      "title": "Turkey Meatloaf",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "6e486176dc40"
+      ],
+      "rotations": {
+        "6e486176dc40": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-20aff8bf5d2b",
+      "title": "Beef Meatloaf & Vegetable Variation",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "20aff8bf5d2b"
+      ],
+      "rotations": {
+        "20aff8bf5d2b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a5047e1b4f20",
+      "title": "Beef Stroganoff",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "a5047e1b4f20",
+        "5394a04b3d6f"
+      ],
+      "rotations": {
+        "a5047e1b4f20": 0,
+        "5394a04b3d6f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-923a0e8d6dd7",
+      "title": "Pork Chop Casserole",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "923a0e8d6dd7"
+      ],
+      "rotations": {
+        "923a0e8d6dd7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-90e7cfe3c05e",
+      "title": "Pork & Apples",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "90e7cfe3c05e",
+        "f10583a762d1"
+      ],
+      "rotations": {
+        "90e7cfe3c05e": 0,
+        "f10583a762d1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e906f031f0ee",
+      "title": "Sweet & Sour Pork",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "e906f031f0ee",
+        "40dbf2ce20ac"
+      ],
+      "rotations": {
+        "e906f031f0ee": 0,
+        "40dbf2ce20ac": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-582f44bf10b9",
+      "title": "Meat & Pizza Tips",
+      "category": "Meat & Poultry",
+      "scanIds": [
+        "582f44bf10b9"
+      ],
+      "rotations": {
+        "582f44bf10b9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-54ebf2c09605",
+      "title": "Iced Tea",
+      "category": "Beverages",
+      "scanIds": [
+        "54ebf2c09605"
+      ],
+      "rotations": {
+        "54ebf2c09605": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3f7f5d9733fc",
+      "title": "Orange Lemonade",
+      "category": "Beverages",
+      "scanIds": [
+        "3f7f5d9733fc"
+      ],
+      "rotations": {
+        "3f7f5d9733fc": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6c400fefe38b",
+      "title": "Zucchini Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "6c400fefe38b",
+        "30707c09487e"
+      ],
+      "rotations": {
+        "6c400fefe38b": 0,
+        "30707c09487e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a6e89f2e118f",
+      "title": "Holiday Pumpkin Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "a6e89f2e118f",
+        "0b0069874f70"
+      ],
+      "rotations": {
+        "a6e89f2e118f": 0,
+        "0b0069874f70": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5e2ff7d59418",
+      "title": "Monkey Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "5e2ff7d59418"
+      ],
+      "rotations": {
+        "5e2ff7d59418": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-af5803e26513",
+      "title": "Orange Tea Loaf",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "af5803e26513",
+        "619fe1c8cc58"
+      ],
+      "rotations": {
+        "af5803e26513": 0,
+        "619fe1c8cc58": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6ddb1d5a5c30",
+      "title": "Cranberry Nut Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "6ddb1d5a5c30",
+        "29eaabe80c3f"
+      ],
+      "rotations": {
+        "6ddb1d5a5c30": 0,
+        "29eaabe80c3f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a6f22523b3c8",
+      "title": "Cinnamon-Apple Bread Variation",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "a6f22523b3c8"
+      ],
+      "rotations": {
+        "a6f22523b3c8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-75398da7853f",
+      "title": "Cinnamon Orange Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "75398da7853f"
+      ],
+      "rotations": {
+        "75398da7853f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e18dd7b27948",
+      "title": "Spiced Apple Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "e18dd7b27948"
+      ],
+      "rotations": {
+        "e18dd7b27948": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-67d613d31d78",
+      "title": "Applesauce Spice Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "67d613d31d78"
+      ],
+      "rotations": {
+        "67d613d31d78": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-02ce87daf419",
+      "title": "Banana Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "02ce87daf419"
+      ],
+      "rotations": {
+        "02ce87daf419": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4d0aa5dec86d",
+      "title": "Banana Nut Bread — blender recipe",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "4d0aa5dec86d"
+      ],
+      "rotations": {
+        "4d0aa5dec86d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bb9e53f15e73",
+      "title": "Cinnamon Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "bb9e53f15e73",
+        "ebb00995580c"
+      ],
+      "rotations": {
+        "bb9e53f15e73": 0,
+        "ebb00995580c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4b088e5afbc8",
+      "title": "Date & Nut Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "4b088e5afbc8"
+      ],
+      "rotations": {
+        "4b088e5afbc8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-febcef45e6e7",
+      "title": "Pumpkin Bread",
+      "category": "Sweet Breads",
+      "scanIds": [
+        "febcef45e6e7",
+        "92ef53060600"
+      ],
+      "rotations": {
+        "febcef45e6e7": 0,
+        "92ef53060600": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-77c3c1128b1f",
+      "title": "Cornmeal Shortcake",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "77c3c1128b1f",
+        "86c371223cef"
+      ],
+      "rotations": {
+        "77c3c1128b1f": 0,
+        "86c371223cef": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e23155757cfb",
+      "title": "Quick Biscuits",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "e23155757cfb",
+        "6d6198182d62"
+      ],
+      "rotations": {
+        "e23155757cfb": 0,
+        "6d6198182d62": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-8c38682d3b95",
+      "title": "White Lily Light Biscuits",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "8c38682d3b95"
+      ],
+      "rotations": {
+        "8c38682d3b95": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7254a8ae344f",
+      "title": "White Lily Biscuits — clipped card",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "7254a8ae344f"
+      ],
+      "rotations": {
+        "7254a8ae344f": 90
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-848a16616cad",
+      "title": "Scones — Lemon Poppy Seed & Orange",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "848a16616cad",
+        "ad02ab779d8f"
+      ],
+      "rotations": {
+        "848a16616cad": 0,
+        "ad02ab779d8f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e9b6c28f6301",
+      "title": "Focaccia Bread",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "e9b6c28f6301",
+        "79410792f8a2"
+      ],
+      "rotations": {
+        "e9b6c28f6301": 0,
+        "79410792f8a2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-265be4622e2a",
+      "title": "Cream of Tartar Biscuits",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "265be4622e2a",
+        "92e9aa6c2ccc"
+      ],
+      "rotations": {
+        "265be4622e2a": 0,
+        "92e9aa6c2ccc": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-121aa26e0a3a",
+      "title": "White Bread, Rolls & Bread Sticks",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "121aa26e0a3a",
+        "3a4bae52a3d6"
+      ],
+      "rotations": {
+        "121aa26e0a3a": 0,
+        "3a4bae52a3d6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1eebe37163ac",
+      "title": "Irish Soda Bread",
+      "category": "Breads & Biscuits",
+      "scanIds": [
+        "1eebe37163ac",
+        "8d940e5a7b81"
+      ],
+      "rotations": {
+        "1eebe37163ac": 0,
+        "8d940e5a7b81": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-33b3c971ba53",
+      "title": "Hawaiian Coffee Cake",
+      "category": "Breakfast",
+      "scanIds": [
+        "33b3c971ba53"
+      ],
+      "rotations": {
+        "33b3c971ba53": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b259325a2c75",
+      "title": "Apple Raisin Coffee Cake",
+      "category": "Breakfast",
+      "scanIds": [
+        "b259325a2c75"
+      ],
+      "rotations": {
+        "b259325a2c75": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-387624e04abd",
+      "title": "Sour Cream Coffee Cake",
+      "category": "Breakfast",
+      "scanIds": [
+        "387624e04abd",
+        "5095fe4bdc4a"
+      ],
+      "rotations": {
+        "387624e04abd": 0,
+        "5095fe4bdc4a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-543cbcc10ae4",
+      "title": "Microwave Omelet",
+      "category": "Breakfast",
+      "scanIds": [
+        "543cbcc10ae4"
+      ],
+      "rotations": {
+        "543cbcc10ae4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-216326c25ac9",
+      "title": "Herb Omelet",
+      "category": "Breakfast",
+      "scanIds": [
+        "216326c25ac9"
+      ],
+      "rotations": {
+        "216326c25ac9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7ed202600124",
+      "title": "Orange Cinnamon French Toast",
+      "category": "Breakfast",
+      "scanIds": [
+        "7ed202600124",
+        "abb289c06178"
+      ],
+      "rotations": {
+        "7ed202600124": 0,
+        "abb289c06178": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-24f22b1eaabc",
+      "title": "Baked French Toast",
+      "category": "Breakfast",
+      "scanIds": [
+        "24f22b1eaabc",
+        "f4f4686b6bea"
+      ],
+      "rotations": {
+        "24f22b1eaabc": 0,
+        "f4f4686b6bea": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c969165126e3",
+      "title": "Oven French Toast",
+      "category": "Breakfast",
+      "scanIds": [
+        "c969165126e3",
+        "321ac2a3d209"
+      ],
+      "rotations": {
+        "c969165126e3": 0,
+        "321ac2a3d209": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0ef296dbcbec",
+      "title": "Apple Pancakes",
+      "category": "Breakfast",
+      "scanIds": [
+        "0ef296dbcbec"
+      ],
+      "rotations": {
+        "0ef296dbcbec": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e6fd145f642f",
+      "title": "Spice Cake with Lingonberry Jam",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "e6fd145f642f",
+        "add55eb76c91"
+      ],
+      "rotations": {
+        "e6fd145f642f": 0,
+        "add55eb76c91": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f1167bfffcac",
+      "title": "Zuppa Inglese — Rum Torte",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "f1167bfffcac",
+        "9728433efd96",
+        "3c6a05c84c92",
+        "2f82f08f14c1"
+      ],
+      "rotations": {
+        "f1167bfffcac": 0,
+        "9728433efd96": 0,
+        "3c6a05c84c92": 0,
+        "2f82f08f14c1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a9b31936b0de",
+      "title": "Three-Egg Sponge Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "a9b31936b0de"
+      ],
+      "rotations": {
+        "a9b31936b0de": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-808d3f27ef5e",
+      "title": "Pound Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "808d3f27ef5e",
+        "0770debe27f1"
+      ],
+      "rotations": {
+        "808d3f27ef5e": 0,
+        "0770debe27f1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6872761bd15d",
+      "title": "Buttermilk Pound Cake & Chocolate Marble Variation",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "6872761bd15d",
+        "0e3ff3134736"
+      ],
+      "rotations": {
+        "6872761bd15d": 0,
+        "0e3ff3134736": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-44003155510f",
+      "title": "Devil’s Food Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "44003155510f",
+        "d915f5df15c0"
+      ],
+      "rotations": {
+        "44003155510f": 0,
+        "d915f5df15c0": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0faf99e07336",
+      "title": "Double-Size Chocolate Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "0faf99e07336",
+        "1679d73cb4fb"
+      ],
+      "rotations": {
+        "0faf99e07336": 0,
+        "1679d73cb4fb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-35ae7d7326d7",
+      "title": "Wonder Chocolate Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "35ae7d7326d7",
+        "6efeea5a4cd7"
+      ],
+      "rotations": {
+        "35ae7d7326d7": 0,
+        "6efeea5a4cd7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-24abb8579fd3",
+      "title": "Blueberry Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "24abb8579fd3",
+        "dc555bd4d05e"
+      ],
+      "rotations": {
+        "24abb8579fd3": 0,
+        "dc555bd4d05e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5c0e938c4901",
+      "title": "Easy Apple Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "5c0e938c4901",
+        "e3553552cb22"
+      ],
+      "rotations": {
+        "5c0e938c4901": 0,
+        "e3553552cb22": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-026e45e1f032",
+      "title": "Dutch Apple Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "026e45e1f032",
+        "0d31883be173"
+      ],
+      "rotations": {
+        "026e45e1f032": 0,
+        "0d31883be173": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-202561237dc3",
+      "title": "Applesauce Cake — Joanne’s",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "202561237dc3"
+      ],
+      "rotations": {
+        "202561237dc3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7b03d77a3ba8",
+      "title": "Applesauce Cake — Mary’s",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "7b03d77a3ba8",
+        "3211d3620687"
+      ],
+      "rotations": {
+        "7b03d77a3ba8": 0,
+        "3211d3620687": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0533d1fffc12",
+      "title": "Fruit Cake",
+      "category": "Cakes & Toppings",
+      "scanIds": [
+        "0533d1fffc12",
+        "6fc4ef21c1ce"
+      ],
+      "rotations": {
+        "0533d1fffc12": 0,
+        "6fc4ef21c1ce": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-09385e73daa2",
+      "title": "Orange-Honey-Pecan Chicken",
+      "category": "Chicken",
+      "scanIds": [
+        "09385e73daa2"
+      ],
+      "rotations": {
+        "09385e73daa2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4703966d3997",
+      "title": "One-Dish Chicken & Stuffing",
+      "category": "Chicken",
+      "scanIds": [
+        "4703966d3997"
+      ],
+      "rotations": {
+        "4703966d3997": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a4cbf619c20f",
+      "title": "Crispy Baked Chicken",
+      "category": "Chicken",
+      "scanIds": [
+        "a4cbf619c20f",
+        "bb9bf11b9f24"
+      ],
+      "rotations": {
+        "a4cbf619c20f": 0,
+        "bb9bf11b9f24": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e6ca9e5fa18e",
+      "title": "Dijon Chicken & Rice",
+      "category": "Chicken",
+      "scanIds": [
+        "e6ca9e5fa18e"
+      ],
+      "rotations": {
+        "e6ca9e5fa18e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-447c7a27cd9b",
+      "title": "Stir-Fry Rice",
+      "category": "Chicken",
+      "scanIds": [
+        "447c7a27cd9b",
+        "919f4feb8654"
+      ],
+      "rotations": {
+        "447c7a27cd9b": 0,
+        "919f4feb8654": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4981aba03ffd",
+      "title": "Chicken Vegetable Stir-Fry — handwritten",
+      "category": "Chicken",
+      "scanIds": [
+        "4981aba03ffd"
+      ],
+      "rotations": {
+        "4981aba03ffd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2784d3273045",
+      "title": "Chicken & Vegetable Stir-Fry — clipping",
+      "category": "Chicken",
+      "scanIds": [
+        "2784d3273045"
+      ],
+      "rotations": {
+        "2784d3273045": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a4c51ed1e231",
+      "title": "Chicken Italiano",
+      "category": "Chicken",
+      "scanIds": [
+        "a4c51ed1e231"
+      ],
+      "rotations": {
+        "a4c51ed1e231": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-21774a73eae3",
+      "title": "Campbell’s Chicken & Pork Recipes",
+      "category": "Chicken",
+      "scanIds": [
+        "21774a73eae3"
+      ],
+      "rotations": {
+        "21774a73eae3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9931504a0fb2",
+      "title": "Turkey Roasting Times",
+      "category": "Chicken",
+      "scanIds": [
+        "9931504a0fb2",
+        "ba3e08eb04c1"
+      ],
+      "rotations": {
+        "9931504a0fb2": 0,
+        "ba3e08eb04c1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9329777a923e",
+      "title": "Chicken & Rice Stew",
+      "category": "Chicken",
+      "scanIds": [
+        "9329777a923e"
+      ],
+      "rotations": {
+        "9329777a923e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-574338e05293",
+      "title": "Chicken-Potato Casserole",
+      "category": "Chicken",
+      "scanIds": [
+        "574338e05293"
+      ],
+      "rotations": {
+        "574338e05293": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b4557f3fdf99",
+      "title": "Orange Glazed Chicken",
+      "category": "Chicken",
+      "scanIds": [
+        "b4557f3fdf99",
+        "c1023b550a24"
+      ],
+      "rotations": {
+        "b4557f3fdf99": 0,
+        "c1023b550a24": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bd6f7756863c",
+      "title": "Chinese Chicken",
+      "category": "Chicken",
+      "scanIds": [
+        "bd6f7756863c",
+        "1dc55e6a3247"
+      ],
+      "rotations": {
+        "bd6f7756863c": 0,
+        "1dc55e6a3247": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f997c7b352e7",
+      "title": "Easy Chicken Pie",
+      "category": "Chicken",
+      "scanIds": [
+        "f997c7b352e7",
+        "f84a70d8b89a"
+      ],
+      "rotations": {
+        "f997c7b352e7": 0,
+        "f84a70d8b89a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0f6b6e26164a",
+      "title": "Quick Chicken & Rice",
+      "category": "Chicken",
+      "scanIds": [
+        "0f6b6e26164a"
+      ],
+      "rotations": {
+        "0f6b6e26164a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6e99c08cd419",
+      "title": "Orange Glazed Chicken — handwritten",
+      "category": "Chicken",
+      "scanIds": [
+        "6e99c08cd419"
+      ],
+      "rotations": {
+        "6e99c08cd419": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-22fa3d0e6538",
+      "title": "Chicken & Vegetables in Foil",
+      "category": "Chicken",
+      "scanIds": [
+        "22fa3d0e6538",
+        "71fd5fe4c4b5"
+      ],
+      "rotations": {
+        "22fa3d0e6538": 0,
+        "71fd5fe4c4b5": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c5ef43c2435c",
+      "title": "Oven-Fried Chicken & Tomato",
+      "category": "Chicken",
+      "scanIds": [
+        "c5ef43c2435c"
+      ],
+      "rotations": {
+        "c5ef43c2435c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5ca02a18799e",
+      "title": "One-Pot Chicken Stew",
+      "category": "Chicken",
+      "scanIds": [
+        "5ca02a18799e",
+        "5bbdf34e2859"
+      ],
+      "rotations": {
+        "5ca02a18799e": 0,
+        "5bbdf34e2859": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1435be67e53b",
+      "title": "Chicken & Rice — uncooked rice version",
+      "category": "Chicken",
+      "scanIds": [
+        "1435be67e53b"
+      ],
+      "rotations": {
+        "1435be67e53b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-354b6410f127",
+      "title": "Orange Baked Chicken",
+      "category": "Chicken",
+      "scanIds": [
+        "354b6410f127"
+      ],
+      "rotations": {
+        "354b6410f127": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9af7f3622d4e",
+      "title": "Turkey or Chicken & Rice Casserole",
+      "category": "Chicken",
+      "scanIds": [
+        "9af7f3622d4e",
+        "46721a3f6da3"
+      ],
+      "rotations": {
+        "9af7f3622d4e": 0,
+        "46721a3f6da3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ebd58e199094",
+      "title": "Pita Chips",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "ebd58e199094"
+      ],
+      "rotations": {
+        "ebd58e199094": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a3f4f27a5887",
+      "title": "Tea",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "a3f4f27a5887"
+      ],
+      "rotations": {
+        "a3f4f27a5887": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-8435eb075d0b",
+      "title": "Shrimp Dip or Spread",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "8435eb075d0b"
+      ],
+      "rotations": {
+        "8435eb075d0b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ce9bba14403e",
+      "title": "Dip for Fresh Fruit",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "ce9bba14403e"
+      ],
+      "rotations": {
+        "ce9bba14403e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-04bb70b934c2",
+      "title": "Low-Calorie Dips & Tuna Dip",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "04bb70b934c2",
+        "a628580b51b2"
+      ],
+      "rotations": {
+        "04bb70b934c2": 0,
+        "a628580b51b2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a8e37b97345e",
+      "title": "Strawberry Yogurt Dip",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "a8e37b97345e"
+      ],
+      "rotations": {
+        "a8e37b97345e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-78661adeb5bf",
+      "title": "Low-Fat Dip Base & Drained Yogurt",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "78661adeb5bf",
+        "1d265d66c0cd"
+      ],
+      "rotations": {
+        "78661adeb5bf": 0,
+        "1d265d66c0cd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9bf92f6bd132",
+      "title": "Veggie Dip",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "9bf92f6bd132"
+      ],
+      "rotations": {
+        "9bf92f6bd132": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-da56a99eb796",
+      "title": "Piña Colada Dip",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "da56a99eb796"
+      ],
+      "rotations": {
+        "da56a99eb796": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-70a788e33057",
+      "title": "Vegetable Dip",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "70a788e33057"
+      ],
+      "rotations": {
+        "70a788e33057": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2727d9bc5636",
+      "title": "Cream Cheese Spread",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "2727d9bc5636"
+      ],
+      "rotations": {
+        "2727d9bc5636": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1fc34720c295",
+      "title": "Tuna Pâté",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "1fc34720c295"
+      ],
+      "rotations": {
+        "1fc34720c295": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f756beef6e62",
+      "title": "Tuna Spread",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "f756beef6e62"
+      ],
+      "rotations": {
+        "f756beef6e62": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1b1f5f5fb938",
+      "title": "Raspberry Swirl Cream Cheese",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "1b1f5f5fb938"
+      ],
+      "rotations": {
+        "1b1f5f5fb938": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e7c857937e8a",
+      "title": "Cinnamon-Orange Butter",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "e7c857937e8a"
+      ],
+      "rotations": {
+        "e7c857937e8a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-123f959da5fa",
+      "title": "Cinnamon Butter",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "123f959da5fa"
+      ],
+      "rotations": {
+        "123f959da5fa": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9cf474216409",
+      "title": "Orange-Pecan Butter",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "9cf474216409"
+      ],
+      "rotations": {
+        "9cf474216409": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c997143e072a",
+      "title": "Applesauce Apple Butter",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "c997143e072a"
+      ],
+      "rotations": {
+        "c997143e072a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-dd643d1f5e64",
+      "title": "Apple Pie Spread",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "dd643d1f5e64"
+      ],
+      "rotations": {
+        "dd643d1f5e64": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-42e11369d9b6",
+      "title": "Crispix Mix",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "42e11369d9b6"
+      ],
+      "rotations": {
+        "42e11369d9b6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-79ee60ac6ff7",
+      "title": "Orange Butter",
+      "category": "Dips & Spreads",
+      "scanIds": [
+        "79ee60ac6ff7"
+      ],
+      "rotations": {
+        "79ee60ac6ff7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a3bdcf7c9cbe",
+      "title": "Rice Measurements & Cooking Guide",
+      "category": "Equivalents",
+      "scanIds": [
+        "a3bdcf7c9cbe"
+      ],
+      "rotations": {
+        "a3bdcf7c9cbe": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5d93055c8fa9",
+      "title": "Cooking Conversions",
+      "category": "Equivalents",
+      "scanIds": [
+        "5d93055c8fa9"
+      ],
+      "rotations": {
+        "5d93055c8fa9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2cb753ba87e7",
+      "title": "Equivalents — Volume & Weight",
+      "category": "Equivalents",
+      "scanIds": [
+        "2cb753ba87e7"
+      ],
+      "rotations": {
+        "2cb753ba87e7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-535e82f26806",
+      "title": "Equivalents — Fruit & Flour",
+      "category": "Equivalents",
+      "scanIds": [
+        "535e82f26806"
+      ],
+      "rotations": {
+        "535e82f26806": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ef56872653ea",
+      "title": "Pasta — Dry & Cooked Measures",
+      "category": "Equivalents",
+      "scanIds": [
+        "ef56872653ea"
+      ],
+      "rotations": {
+        "ef56872653ea": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d851cf388305",
+      "title": "Sugar & Equal Conversion Chart",
+      "category": "Equivalents",
+      "scanIds": [
+        "d851cf388305"
+      ],
+      "rotations": {
+        "d851cf388305": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-63d89fc4f5b4",
+      "title": "Preparation Tips for Fish & Seafood",
+      "category": "Herbs",
+      "scanIds": [
+        "63d89fc4f5b4"
+      ],
+      "rotations": {
+        "63d89fc4f5b4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9aa62f08634d",
+      "title": "Chicken & Herb Crumb Topping",
+      "category": "Herbs",
+      "scanIds": [
+        "9aa62f08634d"
+      ],
+      "rotations": {
+        "9aa62f08634d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3eca21249f15",
+      "title": "Recipes to Find — kitchen index",
+      "category": "Herbs",
+      "scanIds": [
+        "3eca21249f15"
+      ],
+      "rotations": {
+        "3eca21249f15": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4a979a5185ca",
+      "title": "Poultry Herbs",
+      "category": "Herbs",
+      "scanIds": [
+        "4a979a5185ca",
+        "e48ddcd3f70e"
+      ],
+      "rotations": {
+        "4a979a5185ca": 0,
+        "e48ddcd3f70e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d9357ad83561",
+      "title": "Meat Herb Blends",
+      "category": "Herbs",
+      "scanIds": [
+        "d9357ad83561",
+        "9ad80675005d"
+      ],
+      "rotations": {
+        "d9357ad83561": 0,
+        "9ad80675005d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-500918e9ae3f",
+      "title": "Garlic Bread",
+      "category": "Herbs",
+      "scanIds": [
+        "500918e9ae3f"
+      ],
+      "rotations": {
+        "500918e9ae3f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-24597557802d",
+      "title": "Herbed French Bread",
+      "category": "Herbs",
+      "scanIds": [
+        "24597557802d"
+      ],
+      "rotations": {
+        "24597557802d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ebaf3c5769b9",
+      "title": "Vegetable Herbs & Dressings",
+      "category": "Herbs",
+      "scanIds": [
+        "ebaf3c5769b9",
+        "858d6ba2875d"
+      ],
+      "rotations": {
+        "ebaf3c5769b9": 0,
+        "858d6ba2875d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7d6fdfb3f98b",
+      "title": "Herbs for Soup",
+      "category": "Herbs",
+      "scanIds": [
+        "7d6fdfb3f98b"
+      ],
+      "rotations": {
+        "7d6fdfb3f98b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6dee491447cd",
+      "title": "Sweet Anise — kitchen clipping",
+      "category": "Herbs",
+      "scanIds": [
+        "6dee491447cd"
+      ],
+      "rotations": {
+        "6dee491447cd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7f8965d5852a",
+      "title": "Silky Cocoa Crème",
+      "category": "Jell-O",
+      "scanIds": [
+        "7f8965d5852a"
+      ],
+      "rotations": {
+        "7f8965d5852a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6eef586ff5e8",
+      "title": "Jell-O Salad",
+      "category": "Jell-O",
+      "scanIds": [
+        "6eef586ff5e8"
+      ],
+      "rotations": {
+        "6eef586ff5e8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b551f10ddb87",
+      "title": "Pineapple Ring Mold",
+      "category": "Jell-O",
+      "scanIds": [
+        "b551f10ddb87"
+      ],
+      "rotations": {
+        "b551f10ddb87": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-19bc3842bf44",
+      "title": "Molded Cranberry Salad",
+      "category": "Jell-O",
+      "scanIds": [
+        "19bc3842bf44",
+        "2d592a3d8429"
+      ],
+      "rotations": {
+        "19bc3842bf44": 0,
+        "2d592a3d8429": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-89b62b930f97",
+      "title": "Light Pudding",
+      "category": "Jell-O",
+      "scanIds": [
+        "89b62b930f97"
+      ],
+      "rotations": {
+        "89b62b930f97": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1f7e42519c8a",
+      "title": "Pineapple Cream Dessert",
+      "category": "Jell-O",
+      "scanIds": [
+        "1f7e42519c8a",
+        "35694861554b"
+      ],
+      "rotations": {
+        "1f7e42519c8a": 0,
+        "35694861554b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a49b6529f8cc",
+      "title": "Orange Parfait",
+      "category": "Jell-O",
+      "scanIds": [
+        "a49b6529f8cc",
+        "0eacfe35b1d7"
+      ],
+      "rotations": {
+        "a49b6529f8cc": 0,
+        "0eacfe35b1d7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6a3691a20a34",
+      "title": "Diet Snow Pudding",
+      "category": "Jell-O",
+      "scanIds": [
+        "6a3691a20a34"
+      ],
+      "rotations": {
+        "6a3691a20a34": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ec3b96f9b6a4",
+      "title": "Apple Spice Mold",
+      "category": "Jell-O",
+      "scanIds": [
+        "ec3b96f9b6a4",
+        "b522b52e9685"
+      ],
+      "rotations": {
+        "ec3b96f9b6a4": 0,
+        "b522b52e9685": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-574587e5540c",
+      "title": "Apple Gelatin",
+      "category": "Jell-O",
+      "scanIds": [
+        "574587e5540c"
+      ],
+      "rotations": {
+        "574587e5540c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6024c89cfa2d",
+      "title": "Orange Marmalade",
+      "category": "Misc",
+      "scanIds": [
+        "6024c89cfa2d",
+        "b79efad03479"
+      ],
+      "rotations": {
+        "6024c89cfa2d": 0,
+        "b79efad03479": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c4647ffbc4ea",
+      "title": "Cranberry Relish",
+      "category": "Misc",
+      "scanIds": [
+        "c4647ffbc4ea",
+        "a13fc99feefe"
+      ],
+      "rotations": {
+        "c4647ffbc4ea": 0,
+        "a13fc99feefe": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e356f8c8864a",
+      "title": "Pumpkin Raisin Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "e356f8c8864a"
+      ],
+      "rotations": {
+        "e356f8c8864a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ea7231c00c32",
+      "title": "Pumpkin Muffins & Pumpkin Pie Spice",
+      "category": "Muffins",
+      "scanIds": [
+        "ea7231c00c32",
+        "154ff5132847"
+      ],
+      "rotations": {
+        "ea7231c00c32": 0,
+        "154ff5132847": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-66465316f76b",
+      "title": "Orange-Almond Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "66465316f76b"
+      ],
+      "rotations": {
+        "66465316f76b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2991ac666516",
+      "title": "Poppy-Seed-Almond Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "2991ac666516"
+      ],
+      "rotations": {
+        "2991ac666516": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f86590f63325",
+      "title": "Herb Muffins — Basic & Cornmeal",
+      "category": "Muffins",
+      "scanIds": [
+        "f86590f63325"
+      ],
+      "rotations": {
+        "f86590f63325": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-28031f3ff156",
+      "title": "Peach Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "28031f3ff156"
+      ],
+      "rotations": {
+        "28031f3ff156": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d928cb347c14",
+      "title": "Plain Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "d928cb347c14"
+      ],
+      "rotations": {
+        "d928cb347c14": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2aa791bf6b45",
+      "title": "Oatmeal Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "2aa791bf6b45"
+      ],
+      "rotations": {
+        "2aa791bf6b45": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f9ceaaf637df",
+      "title": "Ham & Cheese Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "f9ceaaf637df"
+      ],
+      "rotations": {
+        "f9ceaaf637df": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0eb1af9f86ac",
+      "title": "Doughnut Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "0eb1af9f86ac"
+      ],
+      "rotations": {
+        "0eb1af9f86ac": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-35ee5e7d5e8b",
+      "title": "Cinnamon Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "35ee5e7d5e8b",
+        "3b62429ed712"
+      ],
+      "rotations": {
+        "35ee5e7d5e8b": 0,
+        "3b62429ed712": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-950a16c7ed8b",
+      "title": "Carrot Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "950a16c7ed8b",
+        "82be0bbf517f"
+      ],
+      "rotations": {
+        "950a16c7ed8b": 0,
+        "82be0bbf517f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5b30b7cd165e",
+      "title": "Cornmeal Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "5b30b7cd165e"
+      ],
+      "rotations": {
+        "5b30b7cd165e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0c987c8ef64f",
+      "title": "Coffee Cake from Plain Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "0c987c8ef64f"
+      ],
+      "rotations": {
+        "0c987c8ef64f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-467169f28ca1",
+      "title": "Cinnamon-Orange Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "467169f28ca1"
+      ],
+      "rotations": {
+        "467169f28ca1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c9d48e4ec8f4",
+      "title": "Toasted Hazelnut Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "c9d48e4ec8f4",
+        "0695d1860ff9"
+      ],
+      "rotations": {
+        "c9d48e4ec8f4": 0,
+        "0695d1860ff9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-269792bc775b",
+      "title": "Spiced Apple Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "269792bc775b",
+        "9b41290c3b02"
+      ],
+      "rotations": {
+        "269792bc775b": 0,
+        "9b41290c3b02": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-79c17cfe8901",
+      "title": "Applesauce Raisin Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "79c17cfe8901"
+      ],
+      "rotations": {
+        "79c17cfe8901": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-159d2cbf0c68",
+      "title": "Apricot Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "159d2cbf0c68"
+      ],
+      "rotations": {
+        "159d2cbf0c68": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f18f234d37ee",
+      "title": "Date Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "f18f234d37ee"
+      ],
+      "rotations": {
+        "f18f234d37ee": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-095dab225fb2",
+      "title": "Yogurt Muffins & Variations",
+      "category": "Muffins",
+      "scanIds": [
+        "095dab225fb2",
+        "97b04d89cd10"
+      ],
+      "rotations": {
+        "095dab225fb2": 0,
+        "97b04d89cd10": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-cc366c727982",
+      "title": "Blueberry Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "cc366c727982"
+      ],
+      "rotations": {
+        "cc366c727982": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f073de2e67ab",
+      "title": "Lemon Poppy Seed Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "f073de2e67ab",
+        "75783055634b"
+      ],
+      "rotations": {
+        "f073de2e67ab": 0,
+        "75783055634b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f04aa0a3b08f",
+      "title": "Cranberry-Orange Muffins",
+      "category": "Muffins",
+      "scanIds": [
+        "f04aa0a3b08f",
+        "766ab39b7c99"
+      ],
+      "rotations": {
+        "f04aa0a3b08f": 0,
+        "766ab39b7c99": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-498fa7c16234",
+      "title": "Lite Manicotti & Stuffed Shells",
+      "category": "Pasta",
+      "scanIds": [
+        "498fa7c16234"
+      ],
+      "rotations": {
+        "498fa7c16234": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1102c7fe2d2f",
+      "title": "Campbell’s Tuna-Pasta Cheddar Melt",
+      "category": "Pasta",
+      "scanIds": [
+        "1102c7fe2d2f"
+      ],
+      "rotations": {
+        "1102c7fe2d2f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5ccb1980354c",
+      "title": "Classic Baked Pasta Casserole",
+      "category": "Pasta",
+      "scanIds": [
+        "5ccb1980354c"
+      ],
+      "rotations": {
+        "5ccb1980354c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2f962454fd3b",
+      "title": "Miracle Lasagna with Dry Noodles",
+      "category": "Pasta",
+      "scanIds": [
+        "2f962454fd3b"
+      ],
+      "rotations": {
+        "2f962454fd3b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-26f76a4a6f61",
+      "title": "Quick Primavera",
+      "category": "Pasta",
+      "scanIds": [
+        "26f76a4a6f61"
+      ],
+      "rotations": {
+        "26f76a4a6f61": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-31131f39b010",
+      "title": "Spinach Shells",
+      "category": "Pasta",
+      "scanIds": [
+        "31131f39b010"
+      ],
+      "rotations": {
+        "31131f39b010": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-6852c9b961e2",
+      "title": "Angel Hair Spaghetti with Fresh Tomatoes",
+      "category": "Pasta",
+      "scanIds": [
+        "6852c9b961e2"
+      ],
+      "rotations": {
+        "6852c9b961e2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5d980042dcfb",
+      "title": "Shells Carbonara",
+      "category": "Pasta",
+      "scanIds": [
+        "5d980042dcfb",
+        "c52d0cce7276"
+      ],
+      "rotations": {
+        "5d980042dcfb": 0,
+        "c52d0cce7276": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4d71f48bbe35",
+      "title": "Beef Manicotti",
+      "category": "Pasta",
+      "scanIds": [
+        "4d71f48bbe35",
+        "b9c7622e6361"
+      ],
+      "rotations": {
+        "4d71f48bbe35": 0,
+        "b9c7622e6361": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f3e43dc4cca4",
+      "title": "Angel Hair Pasta with Shrimp",
+      "category": "Pasta",
+      "scanIds": [
+        "f3e43dc4cca4",
+        "975562885c77"
+      ],
+      "rotations": {
+        "f3e43dc4cca4": 0,
+        "975562885c77": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-41a6132a3d5d",
+      "title": "Quick & Easy Vegetable Lasagne",
+      "category": "Pasta",
+      "scanIds": [
+        "41a6132a3d5d",
+        "a416d3d7a2c0"
+      ],
+      "rotations": {
+        "41a6132a3d5d": 0,
+        "a416d3d7a2c0": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ccccc8215d64",
+      "title": "Angel Hair Pasta in Garlic Sauce",
+      "category": "Pasta",
+      "scanIds": [
+        "ccccc8215d64"
+      ],
+      "rotations": {
+        "ccccc8215d64": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-771e42b78ce1",
+      "title": "Fresh Vegetable Lasagne",
+      "category": "Pasta",
+      "scanIds": [
+        "771e42b78ce1",
+        "b9d1ddbf1312"
+      ],
+      "rotations": {
+        "771e42b78ce1": 0,
+        "b9d1ddbf1312": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-92071666ef0f",
+      "title": "Spinach & Pasta",
+      "category": "Pasta",
+      "scanIds": [
+        "92071666ef0f"
+      ],
+      "rotations": {
+        "92071666ef0f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-36cff1e3b28e",
+      "title": "Chicken Rotini Stir-Fry",
+      "category": "Pasta",
+      "scanIds": [
+        "36cff1e3b28e"
+      ],
+      "rotations": {
+        "36cff1e3b28e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-71510b23b2f0",
+      "title": "Spinach Lasagna Rolls",
+      "category": "Pasta",
+      "scanIds": [
+        "71510b23b2f0",
+        "c87fffe229f1"
+      ],
+      "rotations": {
+        "71510b23b2f0": 0,
+        "c87fffe229f1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-875424c21502",
+      "title": "Grilled Asparagus, Morels, Spring Peas & Bowtie Pasta",
+      "category": "Pasta",
+      "scanIds": [
+        "875424c21502",
+        "de40a9ee0d0d"
+      ],
+      "rotations": {
+        "875424c21502": 0,
+        "de40a9ee0d0d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f2224b82265c",
+      "title": "Lite Manicotti & Stuffed Shells — second clipping",
+      "category": "Pasta",
+      "scanIds": [
+        "f2224b82265c"
+      ],
+      "rotations": {
+        "f2224b82265c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bddb9b75b1a9",
+      "title": "Lasagna",
+      "category": "Pasta",
+      "scanIds": [
+        "bddb9b75b1a9",
+        "731597972b33"
+      ],
+      "rotations": {
+        "bddb9b75b1a9": 0,
+        "731597972b33": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ffa3caaeaabb",
+      "title": "Fresh Peas & Baby Pasta Shells",
+      "category": "Pasta",
+      "scanIds": [
+        "ffa3caaeaabb"
+      ],
+      "rotations": {
+        "ffa3caaeaabb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1b8775050724",
+      "title": "Pesto-Cheese Pasta Bites",
+      "category": "Pasta",
+      "scanIds": [
+        "1b8775050724",
+        "041f457e5585"
+      ],
+      "rotations": {
+        "1b8775050724": 0,
+        "041f457e5585": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d3f88ccfff69",
+      "title": "Fettuccine with Spinach",
+      "category": "Pasta",
+      "scanIds": [
+        "d3f88ccfff69"
+      ],
+      "rotations": {
+        "d3f88ccfff69": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-02e7c39d8072",
+      "title": "Pasta Shells Florentine",
+      "category": "Pasta",
+      "scanIds": [
+        "02e7c39d8072"
+      ],
+      "rotations": {
+        "02e7c39d8072": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-82baf299b871",
+      "title": "Lasagna Roll-Ups",
+      "category": "Pasta",
+      "scanIds": [
+        "82baf299b871",
+        "88730c93bf68"
+      ],
+      "rotations": {
+        "82baf299b871": 0,
+        "88730c93bf68": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-66a5d378ed07",
+      "title": "Chocolate Raspberry Yogurt Pie",
+      "category": "Pies",
+      "scanIds": [
+        "66a5d378ed07"
+      ],
+      "rotations": {
+        "66a5d378ed07": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-0bcc132f615e",
+      "title": "Deep-Dish Apple with Bread Crust",
+      "category": "Pies",
+      "scanIds": [
+        "0bcc132f615e"
+      ],
+      "rotations": {
+        "0bcc132f615e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f0cf83cb0907",
+      "title": "Instant Pudding Pie Filling & Variations",
+      "category": "Pies",
+      "scanIds": [
+        "f0cf83cb0907",
+        "9a7001f220e2"
+      ],
+      "rotations": {
+        "f0cf83cb0907": 0,
+        "9a7001f220e2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-986517678b03",
+      "title": "Coconut Dream Pie",
+      "category": "Pies",
+      "scanIds": [
+        "986517678b03"
+      ],
+      "rotations": {
+        "986517678b03": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3ac8f595c4e9",
+      "title": "Package Pudding Pie",
+      "category": "Pies",
+      "scanIds": [
+        "3ac8f595c4e9"
+      ],
+      "rotations": {
+        "3ac8f595c4e9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1cce8b02de62",
+      "title": "Philly Free Three-Step Cheesecake",
+      "category": "Pies",
+      "scanIds": [
+        "1cce8b02de62"
+      ],
+      "rotations": {
+        "1cce8b02de62": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2739bdf63568",
+      "title": "Creamy Chocolate Layered Pie",
+      "category": "Pies",
+      "scanIds": [
+        "2739bdf63568"
+      ],
+      "rotations": {
+        "2739bdf63568": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-425d480d604b",
+      "title": "Double-Layer Pumpkin Pie & Cooked Pudding Variation",
+      "category": "Pies",
+      "scanIds": [
+        "425d480d604b"
+      ],
+      "rotations": {
+        "425d480d604b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-64d3dc6203d1",
+      "title": "No-Bake Squash Pie",
+      "category": "Pies",
+      "scanIds": [
+        "64d3dc6203d1"
+      ],
+      "rotations": {
+        "64d3dc6203d1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c6bbc1bc2fc3",
+      "title": "Squash Pie",
+      "category": "Pies",
+      "scanIds": [
+        "c6bbc1bc2fc3"
+      ],
+      "rotations": {
+        "c6bbc1bc2fc3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1f7d3277b5cc",
+      "title": "Country Spiced Fruit",
+      "category": "Pies",
+      "scanIds": [
+        "1f7d3277b5cc",
+        "ddd0aeabd585"
+      ],
+      "rotations": {
+        "1f7d3277b5cc": 0,
+        "ddd0aeabd585": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e4e7c4a9f34d",
+      "title": "Rhubarb Pie",
+      "category": "Pies",
+      "scanIds": [
+        "e4e7c4a9f34d",
+        "7aaf41b44d36"
+      ],
+      "rotations": {
+        "e4e7c4a9f34d": 0,
+        "7aaf41b44d36": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bbf4e2af4cb2",
+      "title": "Lemon Meringue Pie",
+      "category": "Pies",
+      "scanIds": [
+        "bbf4e2af4cb2"
+      ],
+      "rotations": {
+        "bbf4e2af4cb2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e4826959b78d",
+      "title": "Graham Cracker Crust",
+      "category": "Pies",
+      "scanIds": [
+        "e4826959b78d"
+      ],
+      "rotations": {
+        "e4826959b78d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-99d63dc6fd3f",
+      "title": "Easy Peach Cobbler",
+      "category": "Pies",
+      "scanIds": [
+        "99d63dc6fd3f"
+      ],
+      "rotations": {
+        "99d63dc6fd3f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3ba939313603",
+      "title": "Deep-Dish Peach Cobbler",
+      "category": "Pies",
+      "scanIds": [
+        "3ba939313603"
+      ],
+      "rotations": {
+        "3ba939313603": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e9841dececc3",
+      "title": "Easy Fruit Crisp",
+      "category": "Pies",
+      "scanIds": [
+        "e9841dececc3"
+      ],
+      "rotations": {
+        "e9841dececc3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-27debe40f00e",
+      "title": "No-Bake Cobbler",
+      "category": "Pies",
+      "scanIds": [
+        "27debe40f00e"
+      ],
+      "rotations": {
+        "27debe40f00e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ef64eeac6fb5",
+      "title": "Cherry Pie",
+      "category": "Pies",
+      "scanIds": [
+        "ef64eeac6fb5",
+        "4ce2765d1a6b"
+      ],
+      "rotations": {
+        "ef64eeac6fb5": 0,
+        "4ce2765d1a6b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-49fb162fb951",
+      "title": "Berry Pie for One",
+      "category": "Pies",
+      "scanIds": [
+        "49fb162fb951",
+        "9366c383cac8"
+      ],
+      "rotations": {
+        "49fb162fb951": 0,
+        "9366c383cac8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-615c8618f70f",
+      "title": "Strawberry Pie",
+      "category": "Pies",
+      "scanIds": [
+        "615c8618f70f",
+        "eee69f158dc4"
+      ],
+      "rotations": {
+        "615c8618f70f": 0,
+        "eee69f158dc4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-8d5d4e26f259",
+      "title": "Swedish Apple Pie",
+      "category": "Pies",
+      "scanIds": [
+        "8d5d4e26f259"
+      ],
+      "rotations": {
+        "8d5d4e26f259": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-872258f839f9",
+      "title": "Sunny Apple Crisp",
+      "category": "Pies",
+      "scanIds": [
+        "872258f839f9"
+      ],
+      "rotations": {
+        "872258f839f9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e7ebd2583a94",
+      "title": "Favorite Fruit Pies — recipe chart",
+      "category": "Pies",
+      "scanIds": [
+        "e7ebd2583a94"
+      ],
+      "rotations": {
+        "e7ebd2583a94": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c500bbcce0cf",
+      "title": "Orange Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "c500bbcce0cf"
+      ],
+      "rotations": {
+        "c500bbcce0cf": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-fb07d600d6ee",
+      "title": "Orange Custard Pie",
+      "category": "Puddings",
+      "scanIds": [
+        "fb07d600d6ee"
+      ],
+      "rotations": {
+        "fb07d600d6ee": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4ed71b639b44",
+      "title": "Strawberry Ricotta Filling",
+      "category": "Puddings",
+      "scanIds": [
+        "4ed71b639b44",
+        "a673a9277169"
+      ],
+      "rotations": {
+        "4ed71b639b44": 0,
+        "a673a9277169": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-383f51e853c1",
+      "title": "Soft Custard",
+      "category": "Puddings",
+      "scanIds": [
+        "383f51e853c1"
+      ],
+      "rotations": {
+        "383f51e853c1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-aade975f9ba2",
+      "title": "Package Puddings & Chocolate Syrup",
+      "category": "Puddings",
+      "scanIds": [
+        "aade975f9ba2",
+        "ec7aa9fc22b2"
+      ],
+      "rotations": {
+        "aade975f9ba2": 0,
+        "ec7aa9fc22b2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a811bdd2743e",
+      "title": "Pineapple Yogurt Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "a811bdd2743e"
+      ],
+      "rotations": {
+        "a811bdd2743e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4793209dbd8e",
+      "title": "Apple Parfait Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "4793209dbd8e"
+      ],
+      "rotations": {
+        "4793209dbd8e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-08d651d7bbce",
+      "title": "Chocolate Baked Custard",
+      "category": "Puddings",
+      "scanIds": [
+        "08d651d7bbce"
+      ],
+      "rotations": {
+        "08d651d7bbce": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9e67a9773089",
+      "title": "Peach Bread Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "9e67a9773089"
+      ],
+      "rotations": {
+        "9e67a9773089": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-50519a992f07",
+      "title": "Microwave Custard for One",
+      "category": "Puddings",
+      "scanIds": [
+        "50519a992f07"
+      ],
+      "rotations": {
+        "50519a992f07": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e81639ed66a2",
+      "title": "Baked Custard",
+      "category": "Puddings",
+      "scanIds": [
+        "e81639ed66a2"
+      ],
+      "rotations": {
+        "e81639ed66a2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2222cd640195",
+      "title": "Low-Calorie Bread Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "2222cd640195",
+        "ddb4a284bac0"
+      ],
+      "rotations": {
+        "2222cd640195": 0,
+        "ddb4a284bac0": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9fffeb05a5f6",
+      "title": "Pineapple Rice Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "9fffeb05a5f6"
+      ],
+      "rotations": {
+        "9fffeb05a5f6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e50df17be694",
+      "title": "Chocolate Rice Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "e50df17be694"
+      ],
+      "rotations": {
+        "e50df17be694": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c7596681849e",
+      "title": "Rice Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "c7596681849e"
+      ],
+      "rotations": {
+        "c7596681849e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f9ca0e266ef2",
+      "title": "Grape-Nut Custard",
+      "category": "Puddings",
+      "scanIds": [
+        "f9ca0e266ef2"
+      ],
+      "rotations": {
+        "f9ca0e266ef2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-01d85754994b",
+      "title": "Thick Cream Filling",
+      "category": "Puddings",
+      "scanIds": [
+        "01d85754994b"
+      ],
+      "rotations": {
+        "01d85754994b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-dae2a9099a84",
+      "title": "Indian Pudding",
+      "category": "Puddings",
+      "scanIds": [
+        "dae2a9099a84",
+        "03cfde24ca9f"
+      ],
+      "rotations": {
+        "dae2a9099a84": 0,
+        "03cfde24ca9f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-9f52e20b423a",
+      "title": "Tuna Fettuccine",
+      "category": "Quiche",
+      "scanIds": [
+        "9f52e20b423a"
+      ],
+      "rotations": {
+        "9f52e20b423a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-57561abc9b75",
+      "title": "Italian Spinach Pie",
+      "category": "Quiche",
+      "scanIds": [
+        "57561abc9b75",
+        "13d2654a5869"
+      ],
+      "rotations": {
+        "57561abc9b75": 0,
+        "13d2654a5869": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4aa69012c18d",
+      "title": "Hash Brown Quiche",
+      "category": "Quiche",
+      "scanIds": [
+        "4aa69012c18d",
+        "a66c5cbf0054"
+      ],
+      "rotations": {
+        "4aa69012c18d": 0,
+        "a66c5cbf0054": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1c2fec99c4df",
+      "title": "Impossible Ham & Vegetable Pie",
+      "category": "Quiche",
+      "scanIds": [
+        "1c2fec99c4df",
+        "8d0fe614aa1e"
+      ],
+      "rotations": {
+        "1c2fec99c4df": 0,
+        "8d0fe614aa1e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-44c50befa4bc",
+      "title": "Impossible Ham & Swiss Pie",
+      "category": "Quiche",
+      "scanIds": [
+        "44c50befa4bc",
+        "71ae775e99e7"
+      ],
+      "rotations": {
+        "44c50befa4bc": 0,
+        "71ae775e99e7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b180dec0a785",
+      "title": "Italian Cheese Pie",
+      "category": "Quiche",
+      "scanIds": [
+        "b180dec0a785"
+      ],
+      "rotations": {
+        "b180dec0a785": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-70c0f7196837",
+      "title": "Broccoli Quiche",
+      "category": "Quiche",
+      "scanIds": [
+        "70c0f7196837"
+      ],
+      "rotations": {
+        "70c0f7196837": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e8e3e89cef84",
+      "title": "Microwave Quiche",
+      "category": "Quiche",
+      "scanIds": [
+        "e8e3e89cef84"
+      ],
+      "rotations": {
+        "e8e3e89cef84": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b7f46338056e",
+      "title": "Quiche Lorraine",
+      "category": "Quiche",
+      "scanIds": [
+        "b7f46338056e",
+        "64779c65fcd4"
+      ],
+      "rotations": {
+        "b7f46338056e": 0,
+        "64779c65fcd4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f8b3fba71be8",
+      "title": "Smoked Salmon Quiche",
+      "category": "Quiche",
+      "scanIds": [
+        "f8b3fba71be8"
+      ],
+      "rotations": {
+        "f8b3fba71be8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bef388599b3f",
+      "title": "Asparagus & Crab Quiche",
+      "category": "Quiche",
+      "scanIds": [
+        "bef388599b3f",
+        "1c2fd224a014"
+      ],
+      "rotations": {
+        "bef388599b3f": 0,
+        "1c2fd224a014": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-942861a952f0",
+      "title": "Quiche — Ham, Cheese & Vegetable Variations",
+      "category": "Quiche",
+      "scanIds": [
+        "942861a952f0"
+      ],
+      "rotations": {
+        "942861a952f0": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4c4fbfab00dd",
+      "title": "Marmalade-Raisin Rice",
+      "category": "Quick Meals",
+      "scanIds": [
+        "4c4fbfab00dd",
+        "b2de4bd83807"
+      ],
+      "rotations": {
+        "4c4fbfab00dd": 0,
+        "b2de4bd83807": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-eef4e7cea049",
+      "title": "Cheesy Rice & Broccoli",
+      "category": "Quick Meals",
+      "scanIds": [
+        "eef4e7cea049",
+        "3b03cce0d8a6"
+      ],
+      "rotations": {
+        "eef4e7cea049": 0,
+        "3b03cce0d8a6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-de64b2db3bb3",
+      "title": "Creamy Rice & Vegetables",
+      "category": "Quick Meals",
+      "scanIds": [
+        "de64b2db3bb3",
+        "6abd7474589d"
+      ],
+      "rotations": {
+        "de64b2db3bb3": 0,
+        "6abd7474589d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e1acebd16822",
+      "title": "Hot Tuna Casserole",
+      "category": "Quick Meals",
+      "scanIds": [
+        "e1acebd16822"
+      ],
+      "rotations": {
+        "e1acebd16822": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-af66377f313b",
+      "title": "Quick Fixin’ Tuna Supper",
+      "category": "Quick Meals",
+      "scanIds": [
+        "af66377f313b"
+      ],
+      "rotations": {
+        "af66377f313b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2fe88a6e7842",
+      "title": "Quick Saucy Chicken Casserole",
+      "category": "Quick Meals",
+      "scanIds": [
+        "2fe88a6e7842"
+      ],
+      "rotations": {
+        "2fe88a6e7842": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ab2d0554eb20",
+      "title": "Easy Chicken Pot Pie",
+      "category": "Quick Meals",
+      "scanIds": [
+        "ab2d0554eb20"
+      ],
+      "rotations": {
+        "ab2d0554eb20": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-65af02b1cce7",
+      "title": "Fennel Salad Dressing",
+      "category": "Salads",
+      "scanIds": [
+        "65af02b1cce7"
+      ],
+      "rotations": {
+        "65af02b1cce7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-970dc2e2bc8a",
+      "title": "Fresh Herb Vinaigrette",
+      "category": "Salads",
+      "scanIds": [
+        "970dc2e2bc8a"
+      ],
+      "rotations": {
+        "970dc2e2bc8a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-672bdd63026c",
+      "title": "Cole Slaw Dressing — Poppy & Celery Seed",
+      "category": "Salads",
+      "scanIds": [
+        "672bdd63026c"
+      ],
+      "rotations": {
+        "672bdd63026c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-08faf1ba697e",
+      "title": "Cole Slaw Dressing — Mayo, Vinegar & Sugar",
+      "category": "Salads",
+      "scanIds": [
+        "08faf1ba697e"
+      ],
+      "rotations": {
+        "08faf1ba697e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ce61722d85e7",
+      "title": "Poppy Seed Dressing for Fruit Salad",
+      "category": "Salads",
+      "scanIds": [
+        "ce61722d85e7"
+      ],
+      "rotations": {
+        "ce61722d85e7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-54b735f3e0c4",
+      "title": "Raspberry Walnut Chicken Salad",
+      "category": "Salads",
+      "scanIds": [
+        "54b735f3e0c4"
+      ],
+      "rotations": {
+        "54b735f3e0c4": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b033ccee3f31",
+      "title": "Trade Winds Salad",
+      "category": "Salads",
+      "scanIds": [
+        "b033ccee3f31",
+        "55750b017ef5"
+      ],
+      "rotations": {
+        "b033ccee3f31": 0,
+        "55750b017ef5": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5c030753bf92",
+      "title": "Garden Macaroni Salad",
+      "category": "Salads",
+      "scanIds": [
+        "5c030753bf92",
+        "055a498c70f8"
+      ],
+      "rotations": {
+        "5c030753bf92": 0,
+        "055a498c70f8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b9c7d46f1d2e",
+      "title": "Cold Salads & Dressings — Chicken, Turkey & Pasta",
+      "category": "Salads",
+      "scanIds": [
+        "b9c7d46f1d2e",
+        "e2b8b4a03eff"
+      ],
+      "rotations": {
+        "b9c7d46f1d2e": 0,
+        "e2b8b4a03eff": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-26e92a58499d",
+      "title": "Fresh Fruit Shell Salad",
+      "category": "Salads",
+      "scanIds": [
+        "26e92a58499d"
+      ],
+      "rotations": {
+        "26e92a58499d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-403dad51d95f",
+      "title": "Carrot Salad",
+      "category": "Salads",
+      "scanIds": [
+        "403dad51d95f"
+      ],
+      "rotations": {
+        "403dad51d95f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-314fb7dc87e3",
+      "title": "Carrot & Ginger Salad",
+      "category": "Salads",
+      "scanIds": [
+        "314fb7dc87e3"
+      ],
+      "rotations": {
+        "314fb7dc87e3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-257a09ed0013",
+      "title": "Three-Bean Salad",
+      "category": "Salads",
+      "scanIds": [
+        "257a09ed0013"
+      ],
+      "rotations": {
+        "257a09ed0013": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-66fe79e0a1be",
+      "title": "Carrot Crunch Salad",
+      "category": "Salads",
+      "scanIds": [
+        "66fe79e0a1be"
+      ],
+      "rotations": {
+        "66fe79e0a1be": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-2ad87fa4fa8f",
+      "title": "Bow Tie Pasta Salad",
+      "category": "Salads",
+      "scanIds": [
+        "2ad87fa4fa8f"
+      ],
+      "rotations": {
+        "2ad87fa4fa8f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d046702fd491",
+      "title": "Pickled Beets",
+      "category": "Salads",
+      "scanIds": [
+        "d046702fd491"
+      ],
+      "rotations": {
+        "d046702fd491": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-36b1dc30de5f",
+      "title": "Keeping Salads Crisp",
+      "category": "Salads",
+      "scanIds": [
+        "36b1dc30de5f",
+        "be9e574452ef"
+      ],
+      "rotations": {
+        "36b1dc30de5f": 0,
+        "be9e574452ef": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-abca63840da7",
+      "title": "Pasta Salad Primavera",
+      "category": "Salads",
+      "scanIds": [
+        "abca63840da7"
+      ],
+      "rotations": {
+        "abca63840da7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-63624bb976e7",
+      "title": "Crispy Garden Pasta Salad",
+      "category": "Salads",
+      "scanIds": [
+        "63624bb976e7"
+      ],
+      "rotations": {
+        "63624bb976e7": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-bf1f69efc35b",
+      "title": "Cranberry Sauce",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "bf1f69efc35b"
+      ],
+      "rotations": {
+        "bf1f69efc35b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f9c99e365908",
+      "title": "Sammy’s Sauce",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "f9c99e365908"
+      ],
+      "rotations": {
+        "f9c99e365908": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-a841c63e0854",
+      "title": "White Sauce — fat-free variation",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "a841c63e0854",
+        "d8effe64759c"
+      ],
+      "rotations": {
+        "a841c63e0854": 0,
+        "d8effe64759c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-8dae781abd10",
+      "title": "Orange-Mustard Glaze",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "8dae781abd10"
+      ],
+      "rotations": {
+        "8dae781abd10": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-4e87d94d7e41",
+      "title": "Ham Golden Sauce",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "4e87d94d7e41"
+      ],
+      "rotations": {
+        "4e87d94d7e41": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-77b920c7fdff",
+      "title": "Cocktail Meatball Sauce",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "77b920c7fdff"
+      ],
+      "rotations": {
+        "77b920c7fdff": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-07f2c799c140",
+      "title": "Leek-Crab Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "07f2c799c140"
+      ],
+      "rotations": {
+        "07f2c799c140": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-adf59c3d4d45",
+      "title": "Spinach & Rice Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "adf59c3d4d45"
+      ],
+      "rotations": {
+        "adf59c3d4d45": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-636e40f42d45",
+      "title": "Farm Market Soup Stew",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "636e40f42d45",
+        "233b84ac12f9"
+      ],
+      "rotations": {
+        "636e40f42d45": 0,
+        "233b84ac12f9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-34ccd2cf8dfd",
+      "title": "Sausage Vegetable Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "34ccd2cf8dfd",
+        "79eb9a154f4e"
+      ],
+      "rotations": {
+        "34ccd2cf8dfd": 0,
+        "79eb9a154f4e": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d1e3a286e069",
+      "title": "Spinach Soup Garnished with Almonds",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "d1e3a286e069"
+      ],
+      "rotations": {
+        "d1e3a286e069": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-1d429ef0dc97",
+      "title": "Tortellini Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "1d429ef0dc97"
+      ],
+      "rotations": {
+        "1d429ef0dc97": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-59248d97c5c4",
+      "title": "Garden Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "59248d97c5c4",
+        "d11648b9d444"
+      ],
+      "rotations": {
+        "59248d97c5c4": 0,
+        "d11648b9d444": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-94654738b9c9",
+      "title": "Easy Vegetable Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "94654738b9c9"
+      ],
+      "rotations": {
+        "94654738b9c9": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e42c95902b39",
+      "title": "Vegetable Stock",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "e42c95902b39"
+      ],
+      "rotations": {
+        "e42c95902b39": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-642fce7343c2",
+      "title": "Chicken Stock",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "642fce7343c2"
+      ],
+      "rotations": {
+        "642fce7343c2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ec7a83139f54",
+      "title": "Ginger-Scented Butternut Squash Soup",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "ec7a83139f54"
+      ],
+      "rotations": {
+        "ec7a83139f54": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-fc7bc56226d8",
+      "title": "Roasted Cherry-Tomato & Fennel Soup with Basil",
+      "category": "Soups & Sauces",
+      "scanIds": [
+        "fc7bc56226d8"
+      ],
+      "rotations": {
+        "fc7bc56226d8": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-62e6b3108e60",
+      "title": "Spices to Use with Fruit",
+      "category": "Spices & Fruit",
+      "scanIds": [
+        "62e6b3108e60"
+      ],
+      "rotations": {
+        "62e6b3108e60": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-971402c6ab55",
+      "title": "Triple-Berry Jam",
+      "category": "Spices & Fruit",
+      "scanIds": [
+        "971402c6ab55",
+        "1f61f0fc5e69"
+      ],
+      "rotations": {
+        "971402c6ab55": 0,
+        "1f61f0fc5e69": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-316bb382a70d",
+      "title": "Fruit Salad with Light & Luscious Dressing",
+      "category": "Spices & Fruit",
+      "scanIds": [
+        "316bb382a70d",
+        "59ed9b2a289f"
+      ],
+      "rotations": {
+        "316bb382a70d": 0,
+        "59ed9b2a289f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-749a1b2deec2",
+      "title": "Cutting Fat with Fruit Purées",
+      "category": "Substitutes",
+      "scanIds": [
+        "749a1b2deec2"
+      ],
+      "rotations": {
+        "749a1b2deec2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-25f4bd380c47",
+      "title": "Tips for Baking with Fruit Purées",
+      "category": "Substitutes",
+      "scanIds": [
+        "25f4bd380c47"
+      ],
+      "rotations": {
+        "25f4bd380c47": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-80ca1a59e810",
+      "title": "Substitutes in Muffins",
+      "category": "Substitutes",
+      "scanIds": [
+        "80ca1a59e810"
+      ],
+      "rotations": {
+        "80ca1a59e810": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-239bed63811a",
+      "title": "Homemade Egg Substitute",
+      "category": "Substitutes",
+      "scanIds": [
+        "239bed63811a"
+      ],
+      "rotations": {
+        "239bed63811a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-aac150436a08",
+      "title": "Kitchen Substitutions",
+      "category": "Substitutes",
+      "scanIds": [
+        "aac150436a08"
+      ],
+      "rotations": {
+        "aac150436a08": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-caedb9a6569b",
+      "title": "Kitchen Tips — Pie Shells & Chopping Apples",
+      "category": "Tips",
+      "scanIds": [
+        "caedb9a6569b"
+      ],
+      "rotations": {
+        "caedb9a6569b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e14fb8df4571",
+      "title": "Cheese, Fruit & Fruit-Juice Toppings",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "e14fb8df4571"
+      ],
+      "rotations": {
+        "e14fb8df4571": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b3299ce6fe2f",
+      "title": "Granola Topping",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "b3299ce6fe2f"
+      ],
+      "rotations": {
+        "b3299ce6fe2f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-5df8df6345a1",
+      "title": "Apple Crumble Topping",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "5df8df6345a1"
+      ],
+      "rotations": {
+        "5df8df6345a1": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-289c65f26213",
+      "title": "Streusel Pie Topping",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "289c65f26213"
+      ],
+      "rotations": {
+        "289c65f26213": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-82cb4881a2cb",
+      "title": "Fruit Gel, Fruit Spice Glaze & Yogurt Sauce",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "82cb4881a2cb"
+      ],
+      "rotations": {
+        "82cb4881a2cb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-04726d04098c",
+      "title": "Pineapple Glaze",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "04726d04098c"
+      ],
+      "rotations": {
+        "04726d04098c": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3d537ff9d6ee",
+      "title": "Pineapple Frosting",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "3d537ff9d6ee"
+      ],
+      "rotations": {
+        "3d537ff9d6ee": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e619b76dd0dd",
+      "title": "Equal Cranberry Sauce & Thanksgiving Clipping",
+      "category": "Toppings & Glaze",
+      "scanIds": [
+        "e619b76dd0dd",
+        "c6de5f8fae89"
+      ],
+      "rotations": {
+        "e619b76dd0dd": 0,
+        "c6de5f8fae89": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d59f0942940a",
+      "title": "Best Pickled Beets",
+      "category": "Vegetables",
+      "scanIds": [
+        "d59f0942940a"
+      ],
+      "rotations": {
+        "d59f0942940a": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-951e5b4356e6",
+      "title": "Spiced Carrots",
+      "category": "Vegetables",
+      "scanIds": [
+        "951e5b4356e6"
+      ],
+      "rotations": {
+        "951e5b4356e6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3c86a3002557",
+      "title": "Fresh Vegetable Mix",
+      "category": "Vegetables",
+      "scanIds": [
+        "3c86a3002557"
+      ],
+      "rotations": {
+        "3c86a3002557": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e8bb5d51519f",
+      "title": "Stuffed Peppers",
+      "category": "Vegetables",
+      "scanIds": [
+        "e8bb5d51519f"
+      ],
+      "rotations": {
+        "e8bb5d51519f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3a3df76c01fd",
+      "title": "Zucchini & Tomato Casserole",
+      "category": "Vegetables",
+      "scanIds": [
+        "3a3df76c01fd"
+      ],
+      "rotations": {
+        "3a3df76c01fd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-c65588bbd157",
+      "title": "Broiled Zucchini",
+      "category": "Vegetables",
+      "scanIds": [
+        "c65588bbd157"
+      ],
+      "rotations": {
+        "c65588bbd157": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-57a69af5559b",
+      "title": "Cumin Rice",
+      "category": "Vegetables",
+      "scanIds": [
+        "57a69af5559b"
+      ],
+      "rotations": {
+        "57a69af5559b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-731429c7499d",
+      "title": "Potato Spinach Casserole",
+      "category": "Vegetables",
+      "scanIds": [
+        "731429c7499d"
+      ],
+      "rotations": {
+        "731429c7499d": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-b05003ecc4d2",
+      "title": "Microwave Stuffed Tomatoes",
+      "category": "Vegetables",
+      "scanIds": [
+        "b05003ecc4d2"
+      ],
+      "rotations": {
+        "b05003ecc4d2": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-89aa4da6c966",
+      "title": "Green Beans & Tomato",
+      "category": "Vegetables",
+      "scanIds": [
+        "89aa4da6c966"
+      ],
+      "rotations": {
+        "89aa4da6c966": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7a35ab1a5fbb",
+      "title": "Favorite Baked Potato Topping",
+      "category": "Vegetables",
+      "scanIds": [
+        "7a35ab1a5fbb"
+      ],
+      "rotations": {
+        "7a35ab1a5fbb": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-3842e7cfe092",
+      "title": "Snow Peas — cooking tips",
+      "category": "Vegetables",
+      "scanIds": [
+        "3842e7cfe092"
+      ],
+      "rotations": {
+        "3842e7cfe092": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-d8805bd84d9b",
+      "title": "Roasted Tomatoes",
+      "category": "Vegetables",
+      "scanIds": [
+        "d8805bd84d9b"
+      ],
+      "rotations": {
+        "d8805bd84d9b": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e644733c4cde",
+      "title": "Fennel with Tomato",
+      "category": "Vegetables",
+      "scanIds": [
+        "e644733c4cde"
+      ],
+      "rotations": {
+        "e644733c4cde": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-7bba809266cf",
+      "title": "Stuffed Artichokes",
+      "category": "Vegetables",
+      "scanIds": [
+        "7bba809266cf",
+        "8bcd611fdd0f"
+      ],
+      "rotations": {
+        "7bba809266cf": 0,
+        "8bcd611fdd0f": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-643a90440653",
+      "title": "Skinny Mashed Potatoes",
+      "category": "Vegetables",
+      "scanIds": [
+        "643a90440653"
+      ],
+      "rotations": {
+        "643a90440653": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-e7a279b798a0",
+      "title": "Eggplant Parmesan",
+      "category": "Vegetables",
+      "scanIds": [
+        "e7a279b798a0",
+        "2faa47745c60"
+      ],
+      "rotations": {
+        "e7a279b798a0": 0,
+        "2faa47745c60": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f4b8299df060",
+      "title": "Spinach Frittata",
+      "category": "Vegetables",
+      "scanIds": [
+        "f4b8299df060",
+        "ad6cc01a07a3"
+      ],
+      "rotations": {
+        "f4b8299df060": 0,
+        "ad6cc01a07a3": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-f1413411f1cd",
+      "title": "Rice with Beef & Onion Soup",
+      "category": "Vegetables",
+      "scanIds": [
+        "f1413411f1cd"
+      ],
+      "rotations": {
+        "f1413411f1cd": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-58b1dabd2331",
+      "title": "Asparagus Casserole Bake",
+      "category": "Vegetables",
+      "scanIds": [
+        "58b1dabd2331"
+      ],
+      "rotations": {
+        "58b1dabd2331": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-47d8e3e71630",
+      "title": "Roasted Asparagus",
+      "category": "Vegetables",
+      "scanIds": [
+        "47d8e3e71630"
+      ],
+      "rotations": {
+        "47d8e3e71630": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-eb34d4c89dc8",
+      "title": "Christmas Dinner & Shopping Notes",
+      "category": "Christmas",
+      "scanIds": [
+        "eb34d4c89dc8",
+        "711bd7b921d6"
+      ],
+      "rotations": {
+        "eb34d4c89dc8": 90,
+        "711bd7b921d6": 90
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "id": "card-ccbf57e96db6",
+      "title": "Next Christmas — Baking Plan",
+      "category": "Christmas",
+      "scanIds": [
+        "ccbf57e96db6"
+      ],
+      "rotations": {
+        "ccbf57e96db6": 0
+      },
+      "notes": "",
+      "text": "",
+      "reviewed": false
+    }
+  ]
+}

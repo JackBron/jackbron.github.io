@@ -10,6 +10,7 @@ Static site served by GitHub Pages at <https://jackbron.github.io>.
 | `line-studio/index.html` | Line Studio — single-file cooking-mode app. Deployed copy. |
 | `protoboard-studio/` | Protoboard Studio — stripboard layout designer. Deployed copy. |
 | `christmas/` | Christmas party RSVP, potluck and Secret Santa. Static page plus a Cloudflare Worker in `christmas/worker/`. |
+| `recipes/` | The Recipe Box — scanned recipe cards with a rotating viewer, front/back flipping, search, and a local catalog editor. See `recipes/README.md`. |
 
 Nothing here is built. Every page is hand-written HTML/CSS/JS served as-is, so
 editing a file and pushing is the whole deploy. The one exception is the

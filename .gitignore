@@ -1,5 +1,6 @@
 # Editor / tooling
 .claude/
+.recipe-work/
 
 # Line Studio working folder — source of truth for the app lives here, but the
 # recipe JSONs and Recipe_PDFs are third-party recipe content and stay unpublished.
