@@ -321,25 +321,24 @@ An RSVP page for one party in two rounds. First guests rank the dates they can
 make, claim a potluck dish from a list that updates live, and say whether
 they're in the Secret Santa, ideally before the **RSVP by** deadline counting
 down in the header. Once the host has a headcount they press **Draw names** on
-`christmas/admin/` and text each participant the Secret Santa link and their
-PIN. Nothing is sent automatically. The admin page shows everything except who
-drew whom.
+`christmas/admin/` and share the Secret Santa link. Nothing is sent
+automatically. The admin page shows everything except who drew whom.
 
 ```
 christmas/
   index.html            guest RSVP page
-  santa/index.html      Secret Santa page: PIN in, match out
+  santa/index.html      Secret Santa page: pick your name, open your box
   admin/index.html      host dashboard
   css/christmas.css     all three pages; light and dark, phone first
   js/api.js             Worker URL (API_DEFAULT), fetch helper, formatting, icons,
                         the RSVP countdown, the header lights and tree
   js/guest.js           code → pick your name → rank dates → potluck → Secret Santa → home
-  js/santa.js           PIN sign-in and the reveal
+  js/santa.js           the name list and the reveal
   js/admin.js           tabs: overview, dates, potluck, guests, Secret Santa, settings
   worker/               Cloudflare Worker + Durable Object — the only place data lives
     src/index.js        CORS, forwards /api/* to the single Party object
     src/party.js        state, routes, the ranked-choice count, the draw
-    src/util.js         hashing, signing, shuffling, PINs
+    src/util.js         hashing, signing, shuffling
     wrangler.toml       vars and the Durable Object binding
 ```
 
@@ -361,31 +360,37 @@ host's call.
 tag with a live countdown in the header corner. It's a reminder only: RSVPs
 stay open after it passes.
 
-**Secret Santa PINs.** Every guest gets a random 6-digit PIN when they're added.
-The RSVP page never shows a match; guests who opt in are told a PIN will come
-with the Secret Santa link once it's live. After the draw, the admin **Secret
-Santa** tab lists each participant's PIN with a **Text** button (opens the
-phone's messages app with the link and PIN filled in) and **Copy**. **New PIN**
-replaces one that went to the wrong person. `/christmas/santa/` takes the PIN
-alone and shows that guest's match; wrong PINs are limited to 10 per 10
-minutes per IP.
+**Opening your box.** It's an honor system. The RSVP page never shows a match;
+guests who opt in are told the host will share the Secret Santa link once names
+are drawn. After the draw, the admin **Secret Santa** tab has the message to
+**Copy** or **Text**. `/christmas/santa/` lists everyone in the draw; a guest
+taps their name and gets a box with their name across the top in big letters,
+then taps it to see who they're buying for. The page remembers the pick, and a
+phone already signed in on the RSVP page starts on that guest's box.
+
+**Gift numbers.** The draw also gives every participant a random number from 1
+up. Each Santa sees their person's number and writes it on the gift instead of
+a name, and sees their own number so they know which gift is theirs. The host
+sees the numbers in the **Secret Santa** tab.
 
 **Why one Durable Object.** All state is one JSON document in one SQLite-backed
 Durable Object, and the object handles one request at a time. That is what
 makes the potluck safe — two guests tapping the last pie at the same moment get
 one yes and one "no longer available". KV would have let both win.
 
-**Keeping the host blind.** The pairs never appear in any response except to
-the giver after PIN sign-in, and the admin view is built field by field with no
-path to them. But the host can see every PIN, so the host could sign in as
-anyone. The guarantee is "nothing shows you", not "you can't look".
+**Keeping the host blind.** The admin view is built field by field with no path
+to the pairs. But anyone with the Secret Santa link, the host included, can tap
+any name, so the guarantee is "nothing shows you", not "you can't look".
 
 **The draw.** Everyone who has responded and opted in goes into one shuffled
 gift chain (A→B→C→…→A, so no two people just swap), with nobody drawing someone
 in their own **household**. If households make a chain impossible it falls back
 to any valid assignment, and failing that reports the problem. It needs at
-least 3 people. Guests who haven't responded are left out. **Cancel draw**
-discards every match so the host can draw again; PINs stay the same.
+least 3 people. Guests who haven't responded are left out, and so is anyone who
+answered the date poll without ranking the date the host set; the admin page
+names them and says why, and adding the date to their ranking puts them back.
+Guests can opt out from their RSVP page until names are drawn. **Cancel draw**
+discards every match and gift number so the host can draw again.
 
 ### Setting it up
 

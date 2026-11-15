@@ -1,7 +1,7 @@
 import { DurableObject } from "cloudflare:workers";
 import {
   HttpError, json, readJson, bearer, clip, normCode, firstName,
-  randomId, randomPin, sha256, hmac, timingSafeEqual, shuffle,
+  randomId, sha256, hmac, timingSafeEqual, shuffle,
 } from "./util.js";
 
 const CATEGORIES = ["Appetizer", "Main", "Side", "Dessert", "Drinks", "Other"];
@@ -16,13 +16,13 @@ function freshState() {
     finalDateId: null,
     foods: [],       // { id, name, category, slots }
     guests: [],      // see newGuest()
-    draw: null,      // { at, pairs: { giverId: receiverId } } — only leaves this object for the giver, after PIN sign-in
+    draw: null,      // { at, pairs: { giverId: receiverId }, numbers: { guestId: giftNumber } }
   };
 }
 
-function newGuest(name, household, pin) {
+function newGuest(name, household) {
   return {
-    id: randomId(), name, household, pin,  // pin: the Secret Santa sign-in the host texts out
+    id: randomId(), name, household,
     claimedAt: null, respondedAt: null,
     rank: [], noDates: false,              // rank: date ids, favourite first
     foodId: null, custom: [], noFood: false,  // custom: dishes of their own, on top of foodId
@@ -95,9 +95,8 @@ export class Party extends DurableObject {
     return this.s;
   }
 
-  // Saves from before ranked dates and PINs. Saved straight away so a PIN the
-  // host has already seen can't change under them. Same for gift numbers on a
-  // draw made before they existed.
+  // Saves from older versions. Gift numbers for a draw made before they
+  // existed are saved straight away so they can't change between visits.
   migrate() {
     const s = this.s;
     let changed = false;
@@ -113,10 +112,7 @@ export class Party extends DurableObject {
         g.custom = g.writeIn ? [g.writeIn] : [];
         delete g.writeIn;
       }
-      if (!g.pin) {
-        g.pin = this.newPin();
-        changed = true;
-      }
+      if ("pin" in g) delete g.pin;
     }
     return changed;
   }
@@ -130,13 +126,6 @@ export class Party extends DurableObject {
 
   inSanta(g) {
     return !!g.respondedAt && g.santa && !this.missedDate(g);
-  }
-
-  newPin() {
-    const taken = new Set(this.s.guests.map((g) => g.pin));
-    let pin;
-    do pin = randomPin(); while (taken.has(pin));
-    return pin;
   }
 
   async save() {
@@ -163,7 +152,8 @@ export class Party extends DurableObject {
 
     if (path === "/api/info" && method === "GET") return json({ open: !!this.s.party.code, rsvpBy: this.s.party.rsvpBy });
     if (path === "/api/enter" && method === "POST") return this.enter(request, body);
-    if (path === "/api/santa" && method === "POST") return this.santaLogin(request, body);
+    if (path === "/api/santa" && method === "GET") return this.santaPlayers();
+    if (path === "/api/santa" && method === "POST") return this.santaOpen(body);
     if (path === "/api/claim" && method === "POST") return this.claim(request, body);
     if (path === "/api/me") {
       const g = await this.guestFromAuth(request);
@@ -221,7 +211,7 @@ export class Party extends DurableObject {
     throw new HttpError(401, "This device is no longer signed in. Enter the party code again.");
   }
 
-  // The RSVP page never carries the match: that needs the PIN (santaLogin).
+  // The RSVP page never carries the match: guests open it on the Secret Santa page (santaOpen).
   guestView(g) {
     const s = this.s;
     return {
@@ -244,20 +234,23 @@ export class Party extends DurableObject {
     };
   }
 
-  async santaLogin(request, body) {
+  // Honor system: anyone with the link picks their name and opens their box.
+  santaPlayers() {
     const s = this.s;
     if (!s.draw) throw new HttpError(409, "Secret Santa isn't live yet.");
-    const b = this.bucket(request, "pin", 10, 10 * 60e3);
-    // A device signed in on the RSVP page only accepts that guest's own PIN.
-    const me = bearer(request) ? await this.guestFromAuth(request).catch(() => null) : null;
-    const pin = String(body.pin ?? "").replace(/\D/g, "");
-    const g = pin.length === 6 && s.guests.find((x) => x.pin === pin);
-    if (!g || (me && g.id !== me.id)) {
-      b.n++;
-      throw new HttpError(403, me
-        ? `That isn't ${firstName(me.name)}'s PIN. Check the text from the host.`
-        : "That PIN doesn't match. Check the text from the host.");
-    }
+    return json({
+      players: s.guests
+        .filter((g) => s.draw.pairs[g.id])
+        .map((g) => ({ id: g.id, name: g.name }))
+        .sort((a, b) => a.name.localeCompare(b.name)),
+    });
+  }
+
+  santaOpen(body) {
+    const s = this.s;
+    if (!s.draw) throw new HttpError(409, "Secret Santa isn't live yet.");
+    const g = s.guests.find((x) => x.id === body.guestId && s.draw.pairs[x.id]);
+    if (!g) throw new HttpError(404, "That name isn't in the Secret Santa draw.");
     const receiver = s.guests.find((x) => x.id === s.draw.pairs[g.id]);
     return json({
       name: g.name,
@@ -408,7 +401,7 @@ export class Party extends DurableObject {
       finalDateId: s.finalDateId,
       foods: s.foods.map((f) => ({ ...f, takenBy: s.guests.filter((g) => g.foodId === f.id).map((g) => g.name) })),
       guests: s.guests.map((g) => ({
-        id: g.id, name: g.name, household: g.household, pin: g.pin,
+        id: g.id, name: g.name, household: g.household,
         claimed: !!g.claimedAt, claimedAt: g.claimedAt, respondedAt: g.respondedAt,
         rank: g.rank, noDates: g.noDates, food: foodName(g), custom: g.custom, santa: g.santa, hints: g.hints,
         inDraw: !!s.draw?.pairs[g.id], missedDate: this.missedDate(g), giftNumber: s.draw?.numbers[g.id] ?? null,
@@ -498,7 +491,7 @@ export class Party extends DurableObject {
         if (s.guests.some((g) => g.name.toLowerCase() === name.toLowerCase())) {
           throw new HttpError(409, `${name} is already on the list. Add a last initial to tell them apart.`);
         }
-        s.guests.push(newGuest(name, clip(b.household, 40), this.newPin()));
+        s.guests.push(newGuest(name, clip(b.household, 40)));
         return done();
       }
       const g = s.guests.find((x) => x.id === id);
@@ -513,10 +506,6 @@ export class Party extends DurableObject {
         }
         g.name = name;
         g.household = clip(b.household ?? g.household, 40);
-        return done();
-      }
-      if (action === "pin" && method === "POST") {
-        g.pin = this.newPin();
         return done();
       }
       if (!action && method === "DELETE") {
@@ -552,9 +541,7 @@ export class Party extends DurableObject {
           out.skipped++;
           continue;
         }
-        // Keep the PIN from the file when it's still free, in case it was already texted out.
-        const pin = /^\d{6}$/.test(x.pin) && !s.guests.some((g) => g.pin === x.pin) ? x.pin : this.newPin();
-        s.guests.push(newGuest(name, clip(x.household, 40), pin));
+        s.guests.push(newGuest(name, clip(x.household, 40)));
         out.guests++;
       }
       for (const x of Array.isArray(b.foods) ? b.foods.slice(0, 100) : []) {

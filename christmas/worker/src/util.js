@@ -88,7 +88,3 @@ export function shuffle(list) {
   }
   return list;
 }
-
-export function randomPin() {
-  return String(randomInt(1e6)).padStart(6, "0");
-}

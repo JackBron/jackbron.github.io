@@ -16,7 +16,7 @@
   // Joined Secret Santa but didn't rank the party date, so the Worker leaves them out.
   const missed = () => S.guests.filter((g) => g.santa && g.missedDate);
   const missedFor = (id) => S.guests.filter((g) => g.santa && (g.rank.length || g.noDates) && !g.rank.includes(id));
-  const pinMessage = (g) => `Secret Santa is live! Go to ${santaLink()} and enter your PIN: ${g.pin}`;
+  const santaMessage = () => `Secret Santa is live! Go to ${santaLink()}, pick your name and open your box.`;
 
   async function call(method, path, body) {
     try {
@@ -268,27 +268,25 @@
     const outNote = out.length && final ? `<p class="note">Taken out for the date: <b>${esc(out.map((g) => g.name).join(", "))}</b>.
       They joined Secret Santa but didn't rank ${esc(fmtDay(final))}, the party date. Anyone who adds it to their dates is put back in.</p>` : "";
     const people = S.draw ? S.guests.filter((g) => g.inDraw) : ready;
-    const pins = people.length ? `<section class="card">
-      <h3>PINs</h3>
-      <p class="muted small">${S.draw ? "Text each participant the link and their PIN." : "Send these once you draw names."}</p>
+    const players = S.draw && people.length ? `<section class="card">
+      <h3>Share the link</h3>
+      <p class="muted small">Everyone uses the same link, picks their name and opens their box.</p>
+      <div class="linkbox"><input type="text" readonly value="${esc(santaMessage())}" onclick="this.select()" aria-label="Message">
+        <button class="btn ghost small" data-act="copy-santa">Copy</button></div>
+      <p><a class="btn green small" href="sms:?&body=${encodeURIComponent(santaMessage())}">Text</a></p>
+      <h3 style="margin-top:1.2rem">Gift numbers</h3>
+      <p class="muted small">Random. Each Santa sees their person's number and puts it on the gift instead of a name.</p>
       <div class="table-scroll"><table class="table stack">
-        <thead><tr><th>Participant</th>${S.draw ? "<th>Gift #</th>" : ""}<th>PIN</th><th></th></tr></thead>
+        <thead><tr><th>Participant</th><th>Gift #</th></tr></thead>
         <tbody>${people.map((g) => `<tr>
           <td data-label="Participant"><b>${esc(g.name)}</b></td>
-          ${S.draw ? `<td data-label="Gift #">${g.giftNumber ? `#${g.giftNumber}` : "—"}</td>` : ""}
-          <td data-label="PIN"><code class="pin">${esc(g.pin)}</code></td>
-          <td class="actions">
-            ${S.draw ? `<a class="btn green small" href="sms:?&body=${encodeURIComponent(pinMessage(g))}">Text</a>
-            <button class="btn ghost small" data-copy-msg="${g.id}">Copy</button>` : ""}
-            <button class="btn ghost small" data-new-pin="${g.id}">New PIN</button>
-          </td>
+          <td data-label="Gift #">${g.giftNumber ? `#${g.giftNumber}` : "—"}</td>
         </tr>`).join("")}</tbody>
       </table></div>
-      ${S.draw ? `<p class="hint">Text opens your messages app with the link and PIN filled in. Copy copies the same message. Gift numbers are random; each Santa sees their person's number and labels the gift with it.</p>` : ""}
     </section>` : "";
     return `<section class="card">
       <h2>Secret Santa</h2>
-      <p class="lead">Draw names once you have your headcount. Everyone who responded, joined Secret Santa and ranked the party date is included. Guests see their match on the Secret Santa page with their PIN; matches aren't shown here.</p>
+      <p class="lead">Draw names once you have your headcount. Everyone who responded, joined Secret Santa and ranked the party date is included. Guests pick their name on the Secret Santa page to see their match; matches aren't shown here.</p>
       <p>${santaStatus()}</p>
       ${S.draw ? "" : outNote}
       ${S.draw ? `<button class="btn danger" data-act="cancel-draw">Cancel draw</button>
@@ -296,7 +294,7 @@
       : `<button class="btn green" data-act="draw" ${ready.length < S.minSantas ? "disabled" : ""}>Draw names (${plural(ready.length, "participant")})</button>
         <p class="hint">${waiting.length ? `Not included: ${esc(waiting.map((g) => g.name).join(", "))}. ` : ""}Minimum ${S.minSantas} participants.</p>`}
     </section>
-    ${pins}`;
+    ${players}`;
   }
 
   function settings() {
@@ -317,7 +315,7 @@
     </section>
     <section class="card">
       <h3>Backup</h3>
-      <p class="muted small">Save the guest list and potluck dishes to a file, and load them back after a reset. Importing adds to what's here and skips names already listed. PINs are kept.</p>
+      <p class="muted small">Save the guest list and potluck dishes to a file, and load them back after a reset. Importing adds to what's here and skips names already listed.</p>
       <div class="row" style="align-items:center">
         <button class="btn ghost" data-act="export">Export</button>
         <label class="btn ghost" style="flex:0 0 auto">Import<input type="file" id="import-file" accept=".json,application/json" hidden></label>
@@ -379,7 +377,7 @@
       type: "christmas-party",
       version: 1,
       exportedAt: new Date().toISOString(),
-      guests: S.guests.map((g) => ({ name: g.name, household: g.household || "", pin: g.pin })),
+      guests: S.guests.map((g) => ({ name: g.name, household: g.household || "" })),
       foods: S.foods.map((f) => ({ name: f.name, category: f.category, slots: f.slots })),
     };
     const a = document.createElement("a");
@@ -452,12 +450,6 @@
       render();
       return app.querySelector("[data-edit-guest] input")?.focus();
     }
-    if (d.copyMsg) return copyText(pinMessage(S.guests.find((x) => x.id === d.copyMsg)));
-    if (d.newPin) {
-      const g = S.guests.find((x) => x.id === d.newPin);
-      if (!confirm(`Give ${g.name} a new PIN? The old one stops working.`)) return;
-      return act(() => call("POST", `guests/${d.newPin}/pin`, {}), `New PIN for ${g.name}`);
-    }
     if (d.delGuest) {
       const g = S.guests.find((x) => x.id === d.delGuest);
       if (!confirm(`Remove ${g.name} from the party?`)) return;
@@ -468,6 +460,7 @@
       case "cancel-edit": editing = null; return render();
       case "export": return exportFile();
       case "copy-invite": return copyText(inviteLink());
+      case "copy-santa": return copyText(santaMessage());
       case "draw": {
         const waiting = S.guests.filter((g) => !g.respondedAt);
         if (!confirm(waiting.length ? `Draw now? ${waiting.map((g) => g.name).join(", ")} haven't responded and won't be included.` : "Draw names now?")) return;

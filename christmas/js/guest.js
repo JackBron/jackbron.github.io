@@ -10,7 +10,7 @@
   };
 
   const STEPS = [["dates", "Dates"], ["food", "Potluck"], ["santa", "Secret Santa"], ["review", "Review"]];
-  const PIN_NOTE = "A login PIN will be sent to you with the Secret Santa link once it's live.";
+  const SANTA_NOTE = "The host will share the Secret Santa link once names are drawn.";
   let token = null;
   let me = null;          // last GET /api/me
   let view = "loading";
@@ -281,7 +281,7 @@
       <label class="switch"><input type="checkbox" id="santa-in" ${m.santa ? "checked" : ""} ${locked ? "disabled" : ""}><span class="track" aria-hidden="true"></span>Participate in Secret Santa</label>
       ${locked ? `<p class="hint">Names have already been drawn.</p>` : ""}
       <div id="santa-more" ${m.santa ? "" : "hidden"}>
-        <p class="note pin-note">${ICON_KEY}<span>${PIN_NOTE}</span></p>
+        <p class="note icon-note">${ICON_GIFT}<span>${SANTA_NOTE}</span></p>
         <label class="field"><span>Gift ideas <span class="muted small">(optional)</span></span>
           <textarea id="hints" maxlength="600">${esc(m.hints)}</textarea>
           <span class="hint">Shown to the person who draws your name.</span>
@@ -329,14 +329,14 @@
     }
     if (!s.drawn) {
       return `<section class="card">${head}
-        <p class="muted">You're in. ${PIN_NOTE}</p>
+        <p class="muted">You're in. ${SANTA_NOTE}</p>
         <button class="btn link" data-go="santa">Edit gift ideas</button>
         ${me.finalDate ? `<p class="muted small opt-out">Can't make ${day}? <button class="btn link" data-act="santa-opt-out">Opt out of Secret Santa</button></p>` : ""}
       </section>`;
     }
     if (!s.inDraw) return `<section class="card">${head}<p class="muted">Names were drawn before you RSVPed, so you weren't included. Contact the host.</p></section>`;
     return `<section class="card santa-live">${head}
-      <p>Secret Santa is live. Sign in with the PIN the host texted you.</p>
+      <p>Secret Santa is live. Pick your name and open your box.</p>
       <a class="btn primary block" href="./santa/">Open Secret Santa</a>
     </section>`;
   }
@@ -524,7 +524,7 @@
         return;
       case "sign-out":
         tokenStore.set(null);
-        try { localStorage.removeItem("xmas.pin"); } catch {}  // the Secret Santa page's saved PIN
+        try { localStorage.removeItem("xmas.santa"); } catch {}  // the name picked on the Secret Santa page
         token = me = null;
         hero.innerHTML = TITLE;
         return showCode(inviteCode);

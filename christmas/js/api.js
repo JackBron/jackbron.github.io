@@ -78,7 +78,6 @@ const ICON_STAR = `<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="
 const ICON_UP = `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10l4.5-4.5 4.5 4.5"/></svg>`;
 const ICON_DOWN = `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 6l4.5 4.5 4.5-4.5"/></svg>`;
 const ICON_X = `<svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>`;
-const ICON_KEY = `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="8" r="3"/><path d="M8 8h6.5M12 8v2.5M14.5 8v2"/></svg>`;
 const ICON_GIFT = `<svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="2" y="6" width="12" height="8" rx="1"/><path d="M1.5 6h13M8 6v8"/><path d="M8 6C6.5 3.5 4 3.5 4.5 5.2 4.8 6 8 6 8 6zM8 6c1.5-2.5 4-2.5 3.5-.8C11.2 6 8 6 8 6z"/></svg>`;
 
 // "RSVP by" tag in the header corner, ticking down to the deadline.
