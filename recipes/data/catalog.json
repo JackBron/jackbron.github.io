@@ -96,28 +96,16 @@
       "reviewed": false
     },
     {
-      "id": "card-016353325fa4",
-      "title": "Pumpkin Bread — typed card",
+      "id": "card-afe355f93cd4",
+      "title": "Pumpkin Bread (4 loaves)",
       "category": "Sweet Breads",
       "scanIds": [
+        "afe355f93cd4",
         "016353325fa4"
       ],
       "rotations": {
+        "afe355f93cd4": 0,
         "016353325fa4": 0
-      },
-      "notes": "",
-      "text": "",
-      "reviewed": false
-    },
-    {
-      "id": "card-afe355f93cd4",
-      "title": "Pumpkin Bread — handwritten card",
-      "category": "Sweet Breads",
-      "scanIds": [
-        "afe355f93cd4"
-      ],
-      "rotations": {
-        "afe355f93cd4": 0
       },
       "notes": "",
       "text": "",
@@ -140,28 +128,16 @@
       "reviewed": false
     },
     {
-      "id": "card-6b61556a983d",
-      "title": "Cold Collection — kitchen notes",
-      "category": "Misc",
-      "scanIds": [
-        "6b61556a983d"
-      ],
-      "rotations": {
-        "6b61556a983d": 0
-      },
-      "notes": "",
-      "text": "",
-      "reviewed": false
-    },
-    {
       "id": "card-84ad30c0017a",
       "title": "Chili",
       "category": "Meat & Poultry",
       "scanIds": [
-        "84ad30c0017a"
+        "84ad30c0017a",
+        "6b61556a983d"
       ],
       "rotations": {
-        "84ad30c0017a": 0
+        "84ad30c0017a": 0,
+        "6b61556a983d": 0
       },
       "notes": "",
       "text": "",
@@ -233,8 +209,8 @@
     },
     {
       "id": "card-b4c6bbc1b4bd",
-      "title": "Hungarian Goulash",
-      "category": "Meat & Poultry",
+      "title": "Spaghetti Sauce",
+      "category": "Soups & Sauces",
       "scanIds": [
         "b4c6bbc1b4bd",
         "eb02559e43e9"
@@ -397,8 +373,8 @@
     },
     {
       "id": "card-18a21aa7c0e4",
-      "title": "Chocolate Blender Pudding",
-      "category": "Puddings",
+      "title": "Baileys Irish Cream",
+      "category": "Beverages",
       "scanIds": [
         "18a21aa7c0e4",
         "44c8f75759eb"
@@ -988,28 +964,16 @@
       "reviewed": false
     },
     {
-      "id": "card-a6f22523b3c8",
-      "title": "Cinnamon-Apple Bread Variation",
-      "category": "Sweet Breads",
-      "scanIds": [
-        "a6f22523b3c8"
-      ],
-      "rotations": {
-        "a6f22523b3c8": 0
-      },
-      "notes": "",
-      "text": "",
-      "reviewed": false
-    },
-    {
       "id": "card-75398da7853f",
       "title": "Cinnamon Orange Bread",
       "category": "Sweet Breads",
       "scanIds": [
-        "75398da7853f"
+        "75398da7853f",
+        "a6f22523b3c8"
       ],
       "rotations": {
-        "75398da7853f": 0
+        "75398da7853f": 0,
+        "a6f22523b3c8": 0
       },
       "notes": "",
       "text": "",
@@ -1748,7 +1712,7 @@
     {
       "id": "card-9931504a0fb2",
       "title": "Turkey Roasting Times",
-      "category": "Chicken",
+      "category": "Meat & Poultry",
       "scanIds": [
         "9931504a0fb2",
         "ba3e08eb04c1"
@@ -1972,7 +1936,7 @@
     {
       "id": "card-a3f4f27a5887",
       "title": "Tea",
-      "category": "Dips & Spreads",
+      "category": "Beverages",
       "scanIds": [
         "a3f4f27a5887"
       ],
@@ -2228,7 +2192,7 @@
     {
       "id": "card-42e11369d9b6",
       "title": "Crispix Mix",
-      "category": "Dips & Spreads",
+      "category": "Misc",
       "scanIds": [
         "42e11369d9b6"
       ],
@@ -2340,7 +2304,7 @@
     {
       "id": "card-63d89fc4f5b4",
       "title": "Preparation Tips for Fish & Seafood",
-      "category": "Herbs",
+      "category": "Tips",
       "scanIds": [
         "63d89fc4f5b4"
       ],
@@ -2367,8 +2331,8 @@
     },
     {
       "id": "card-3eca21249f15",
-      "title": "Recipes to Find — kitchen index",
-      "category": "Herbs",
+      "title": "Recipes in Florida (list)",
+      "category": "Misc",
       "scanIds": [
         "3eca21249f15"
       ],
@@ -3516,7 +3480,7 @@
     {
       "id": "card-1f7d3277b5cc",
       "title": "Country Spiced Fruit",
-      "category": "Pies",
+      "category": "Spices & Fruit",
       "scanIds": [
         "1f7d3277b5cc",
         "ddd0aeabd585"
@@ -3603,26 +3567,14 @@
     },
     {
       "id": "card-e9841dececc3",
-      "title": "Easy Fruit Crisp",
+      "title": "Easy Fruit Crisp & No-Bake Cobbler",
       "category": "Pies",
       "scanIds": [
-        "e9841dececc3"
-      ],
-      "rotations": {
-        "e9841dececc3": 0
-      },
-      "notes": "",
-      "text": "",
-      "reviewed": false
-    },
-    {
-      "id": "card-27debe40f00e",
-      "title": "No-Bake Cobbler",
-      "category": "Pies",
-      "scanIds": [
+        "e9841dececc3",
         "27debe40f00e"
       ],
       "rotations": {
+        "e9841dececc3": 0,
         "27debe40f00e": 0
       },
       "notes": "",
@@ -3736,7 +3688,7 @@
     {
       "id": "card-fb07d600d6ee",
       "title": "Orange Custard Pie",
-      "category": "Puddings",
+      "category": "Pies",
       "scanIds": [
         "fb07d600d6ee"
       ],
@@ -3982,7 +3934,7 @@
     {
       "id": "card-9f52e20b423a",
       "title": "Tuna Fettuccine",
-      "category": "Quiche",
+      "category": "Pasta",
       "scanIds": [
         "9f52e20b423a"
       ],
@@ -4957,26 +4909,14 @@
     },
     {
       "id": "card-5df8df6345a1",
-      "title": "Apple Crumble Topping",
+      "title": "Apple Crumble & Streusel Toppings",
       "category": "Toppings & Glaze",
       "scanIds": [
-        "5df8df6345a1"
-      ],
-      "rotations": {
-        "5df8df6345a1": 0
-      },
-      "notes": "",
-      "text": "",
-      "reviewed": false
-    },
-    {
-      "id": "card-289c65f26213",
-      "title": "Streusel Pie Topping",
-      "category": "Toppings & Glaze",
-      "scanIds": [
+        "5df8df6345a1",
         "289c65f26213"
       ],
       "rotations": {
+        "5df8df6345a1": 0,
         "289c65f26213": 0
       },
       "notes": "",

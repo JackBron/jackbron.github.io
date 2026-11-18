@@ -4,15 +4,15 @@ A buildless recipe-card viewer at `/recipes/`. Serve the repository over HTTP
 (for example, `python -m http.server 4173`) and open `/recipes/`.
 There are no external scripts, fonts, services, or runtime dependencies.
 
-Browse the rotary stack with the arrows, Left/Right keys, or a horizontal swipe.
-Click a card or **Turn card over** (Space when a form/control is not focused)
-to see its reverse. **Read closer** opens a larger, zoomable view. Cards with
-more than two scans have extra back-side buttons. A single scanned side gets a
-notes reverse, never an unrelated recipe. The URL remembers the selected card.
+Browse with the arrows, Left/Right keys, or a horizontal swipe. Categories are
+grouped in the sidebar (a dropdown on phones). Click a two-sided card, use the
+**Front / Back** switch, or press Space to flip it. **Enlarge** opens a larger,
+zoomable view; clicking a single-sided card does the same. Cards with more than
+two scans get extra **Back** buttons. The URL remembers the selected card.
 
 ## Correcting the collection
 
-**Organize the box** or **Edit this card** opens the editor. You can:
+**Organize** or **Edit card** opens the editor. You can:
 
 - Correct the title, divider, notes, or an optional checked transcription.
 - Rotate individual scans, promote a side to the front, and attach another scan.
@@ -45,8 +45,8 @@ repository. WebP copies are limited to 2400 pixels on the longest edge; small
 thumbnails keep the organizer and card list lightweight. Only the selected card
 and its neighbors load full-sized images.
 
-The initial collection contains **364 recipe and reference cards, 501 scans,
-and 135 cards with multiple sides**. All titles were named from visual review;
+The collection contains **359 recipe and reference cards, 501 scans, and
+140 cards with multiple sides**. All titles were named from visual review;
 content continuations were matched manually rather than assuming alternating
 front/back scans. The review checkboxes remain available for the owner's final
 check. Twenty-seven scanned category dividers are represented in navigation.

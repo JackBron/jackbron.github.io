@@ -3,64 +3,107 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3efe5">
-  <meta name="description" content="A well-loved collection of recipe cards. Browse the box, turn a card over, and find something good to make.">
-  <title>The Recipe Box</title>
+  <meta name="theme-color" content="#f4f0e6">
+  <meta name="description" content="Scanned family recipe cards, sorted by category, with both sides of each card.">
+  <title>Recipe Box</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='4' y='12' width='32' height='24' rx='4' fill='%233f5946'/%3E%3Cpath d='M9 12V5h22v7' fill='%23eee2bd'/%3E%3Cpath d='M15 24h10' stroke='%23eee2bd' stroke-width='2'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
   <header class="masthead">
-    <a class="brand" href="./" aria-label="The Recipe Box home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14V6h24v8M5 14h30v22H5zM15 24h10"/></svg><span>THE RECIPE BOX<small>Collected. Kept. Cooked again.</small></span></a>
-    <nav aria-label="Collection tools"><a href="../" class="index-link">↖ Project index</a><button id="organize" class="quiet">Organize the box <span aria-hidden="true">↗</span></button></nav>
+    <a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14V6h24v8M5 14h30v22H5zM15 24h10"/></svg>Recipe Box</a>
+    <span id="total-cards" class="total"></span>
+    <nav aria-label="Site"><a href="../" class="index-link">Projects</a><button id="organize" class="outline">Organize</button></nav>
   </header>
-  <main>
-    <section class="intro">
-      <div><p class="eyebrow">FROM THE FAMILY FILES</p><h1>Good things, kept on cards.</h1><p>A few handwritten notes. A few well-loved clippings. Something worth making.</p></div>
-      <div class="collection-stamp"><span id="total-cards">—</span><small>RECIPES<br>AND COUNTING</small></div>
-    </section>
-    <div class="workspace">
-      <aside class="sidebar" aria-label="Recipe categories">
-        <div class="sidebar-heading"><h2>The dividers</h2><span aria-hidden="true">↓</span></div>
-        <div id="categories" class="categories"></div>
-        <p class="sidebar-note">The originals, just as they were saved.<svg viewBox="0 0 60 30" aria-hidden="true"><path d="M2 12Q22 35 50 8m-11 0 13-4-2 13"/></svg></p>
-      </aside>
-      <section class="collection" aria-label="Recipe card viewer">
-        <div class="collection-tools"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Find something good…" aria-label="Search recipes"></label><button id="favorites-filter" class="quiet" aria-pressed="false">♡ <span>Saved recipes</span></button></div>
-        <div class="current-divider"><span id="category-label">All recipes</span><span id="result-count">Opening the box…</span></div>
-        <div id="loading" class="empty-state">Opening the recipe box…</div>
-        <div id="viewer" hidden>
-          <div class="card-heading"><div><p id="card-kicker" class="eyebrow"></p><h2 id="card-title" aria-live="polite" aria-atomic="true"></h2></div><button id="favorite" class="favorite" aria-label="Save this recipe" aria-pressed="false">♡</button></div>
-          <div id="stage" class="stage">
-            <div class="stack-card stack-four" aria-hidden="true"></div><div class="stack-card stack-three" aria-hidden="true"></div><div class="stack-card stack-two" aria-hidden="true"></div>
-            <div id="browse-motion" class="browse-motion"><div id="recipe-card" class="recipe-card">
-              <button id="front-face" class="card-face front-face" aria-label="Turn recipe card over"><img id="front-image" alt=""><span class="paper-label">FRONT <span aria-hidden="true">↻</span></span></button>
-              <button id="back-face" class="card-face back-face" aria-label="Turn recipe card to the front" tabindex="-1" inert><img id="back-image" alt=""><span id="blank-back" class="blank-back"><span class="small-flower" aria-hidden="true">✳</span><strong>Room for a little more.</strong><span>This recipe has one scanned side.<br>Add a back or your own notes in the organizer.</span><span id="back-notes"></span></span><span class="paper-label">BACK <span aria-hidden="true">↻</span></span></button>
-            </div></div>
-            <div class="binding binding-left" aria-hidden="true"></div><div class="binding binding-right" aria-hidden="true"></div><div class="rolodex-base" aria-hidden="true"><span>THE RECIPE BOX</span></div>
-          </div>
-          <div class="card-controls"><button id="previous" class="round" aria-label="Previous recipe">←</button><span id="position" class="position"></span><button id="next" class="round" aria-label="Next recipe">→</button><span class="control-rule"></span><button id="flip" class="flip-button">↻ Turn card over</button><button id="enlarge" class="quiet enlarge-button" aria-label="Read closer">⤢ <span>Read closer</span></button></div>
-          <div class="card-bottom"><span id="side-description">Front of card</span><button id="edit-card" class="text-button">Edit this card ↗</button></div>
-          <div id="extra-pages" class="extra-pages" hidden></div>
-          <p class="keyboard-hint"><kbd>←</kbd> <kbd>→</kbd> browse <span>·</span> <kbd>Space</kbd> turn over <span>·</span> swipe to browse</p>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Categories">
+      <div id="categories" class="categories"></div>
+    </aside>
+
+    <main class="collection">
+      <div class="toolbar">
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="Search titles and card text" aria-label="Search recipes"></label>
+        <select id="category-select" class="category-select" aria-label="Category"></select>
+        <button id="favorites-filter" class="outline" aria-pressed="false"><span aria-hidden="true">♥</span> Saved</button>
+      </div>
+
+      <div id="loading" class="empty-state">Loading…</div>
+
+      <div id="viewer" hidden>
+        <div class="card-heading">
+          <div><h1 id="card-title" aria-live="polite" aria-atomic="true"></h1></div>
+          <button id="favorite" class="favorite" aria-label="Save this recipe" aria-pressed="false">♡</button>
         </div>
-        <div id="empty" class="empty-state" hidden><span aria-hidden="true">✳</span><h2>No cards in this little pile.</h2><p>Try another search or divider.</p><button id="clear-filters">Show all recipes</button></div>
-        <details class="browse-list"><summary>Find a card in this divider <span id="list-count"></span></summary><div id="recipe-list" class="recipe-list"></div></details>
+
+        <div id="stage" class="stage">
+          <div class="stack-card stack-back" aria-hidden="true"></div>
+          <div class="stack-card stack-mid" aria-hidden="true"><span id="stack-tab" class="stack-tab"></span></div>
+          <div id="browse-motion" class="browse-motion">
+            <div id="recipe-card" class="recipe-card">
+              <button id="front-face" class="card-face front-face" aria-label="Show back of card"><img id="front-image" alt=""></button>
+              <button id="back-face" class="card-face back-face" aria-label="Show front of card" tabindex="-1" inert><img id="back-image" alt=""></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-controls">
+          <button id="previous" class="round" aria-label="Previous card">←</button>
+          <div id="sides" class="sides" role="group" aria-label="Card side"></div>
+          <button id="next" class="round" aria-label="Next card">→</button>
+        </div>
+        <div class="card-meta">
+          <span id="position" class="position"></span>
+          <span class="card-actions"><button id="enlarge" class="text-button">Enlarge</button><button id="edit-card" class="text-button">Edit card</button></span>
+        </div>
+        <div id="card-notes" class="card-notes" hidden></div>
+      </div>
+
+      <div id="empty" class="empty-state" hidden><h2>No matching cards</h2><button id="clear-filters" class="outline">Clear filters</button></div>
+
+      <section class="browse-list" aria-labelledby="list-heading">
+        <h2 id="list-heading"><span id="category-label">All recipes</span> <span id="result-count" class="muted"></span></h2>
+        <div id="recipe-list" class="recipe-list"></div>
       </section>
-    </div>
-  </main>
-  <footer class="footer"><span>A collection to come back to.</span><span id="collection-info"></span><span>Made for the kitchen.</span></footer>
+    </main>
+  </div>
+
+  <footer class="footer"><span id="collection-info"></span><span class="keyboard-hint"><kbd>←</kbd><kbd>→</kbd> browse · <kbd>Space</kbd> flip</span></footer>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
   <dialog id="organizer" class="organizer">
-    <div class="dialog-top"><div><p class="eyebrow">A PLACE FOR EVERYTHING</p><h2>Organize the box</h2></div><button class="close-button" data-close="organizer" aria-label="Close organizer">✕</button></div>
-    <p class="editor-explanation">Name cards, fix their dividers, and put the right sides together. Changes save in this browser. Export your catalog to keep a backup or update the website.</p>
-    <div class="organizer-actions"><button id="export">Export catalog ↓</button><label class="button">Import catalog ↑<input id="import" type="file" accept="application/json,.json" hidden></label><button id="undo" class="quiet" disabled>Undo last edit</button><span id="edit-status"></span></div>
-    <div class="organizer-layout"><div class="organizer-list"><label class="search"><input id="organizer-search" type="search" placeholder="Find a card to edit…" aria-label="Find card to edit"></label><label class="review-filter"><input id="review-only" type="checkbox"> Only cards needing review</label><div id="organizer-cards"></div></div>
-      <form id="editor" class="editor"><input id="edit-id" type="hidden"><label>Recipe name<input id="edit-title" required maxlength="180"></label><label>Divider<input id="edit-category" list="category-options" required maxlength="80"></label><datalist id="category-options"></datalist><div class="editor-sides-heading"><h3>Scanned sides</h3><button id="add-side" type="button" class="text-button">+ Find / attach a scan</button></div><p class="field-hint">The first scan is the front. Move a scan here to pair cards. Separate a side to make it its own card.</p><div id="edit-sides" class="edit-sides"></div><label>Your notes<textarea id="edit-notes" rows="3" placeholder="A family tip, a variation, a memory…" maxlength="10000"></textarea></label><label>Recipe text <span class="optional">(optional)</span><textarea id="edit-text" rows="5" placeholder="Add a checked transcription here. The original scan always stays available." maxlength="40000"></textarea></label><label class="review-check"><input id="edit-reviewed" type="checkbox"> I’ve checked the title and sides</label><div class="editor-save"><button class="primary" type="submit">Save card</button><span id="editor-feedback" role="status"></span></div></form>
+    <div class="dialog-top"><h2>Organize</h2><button class="close-button" data-close="organizer" aria-label="Close">✕</button></div>
+    <p class="editor-explanation">Edits are saved in this browser only. Export the catalog and replace <code>recipes/data/catalog.json</code> to publish them.</p>
+    <div class="organizer-actions"><button id="export">Export catalog</button><label class="button">Import catalog<input id="import" type="file" accept="application/json,.json" hidden></label><button id="undo" disabled>Undo</button><span id="edit-status"></span></div>
+    <div class="organizer-layout">
+      <div class="organizer-list"><label class="search"><input id="organizer-search" type="search" placeholder="Find a card" aria-label="Find card to edit"></label><label class="review-filter"><input id="review-only" type="checkbox"> Unreviewed only</label><div id="organizer-cards"></div></div>
+      <form id="editor" class="editor">
+        <input id="edit-id" type="hidden">
+        <label>Title<input id="edit-title" required maxlength="180"></label>
+        <label>Category<input id="edit-category" list="category-options" required maxlength="80"></label><datalist id="category-options"></datalist>
+        <div class="editor-sides-heading"><h3>Sides</h3><button id="add-side" type="button" class="text-button">+ Attach a scan</button></div>
+        <p class="field-hint">The first scan is the front. Separating a side turns it into its own card when you save.</p>
+        <div id="edit-sides" class="edit-sides"></div>
+        <label>Notes<textarea id="edit-notes" rows="3" maxlength="10000"></textarea></label>
+        <label>Transcription <span class="optional">(optional)</span><textarea id="edit-text" rows="5" maxlength="40000"></textarea></label>
+        <label class="review-check"><input id="edit-reviewed" type="checkbox"> Title and sides checked</label>
+        <div class="editor-save"><button class="primary" type="submit">Save card</button><span id="editor-feedback" role="status"></span></div>
+      </form>
     </div>
   </dialog>
-  <dialog id="scan-picker" class="scan-picker"><div class="dialog-top"><div><p class="eyebrow">MATCH THE OTHER SIDE</p><h2>Choose a scan</h2></div><button class="close-button" data-close="scan-picker" aria-label="Close scan picker">✕</button></div><p>Attaching a scan moves it from its current card when you save. Every scan stays in the box.</p><div class="picker-filters"><input id="scan-search" type="search" placeholder="Search recipe names or original filenames…" aria-label="Search scans"><select id="scan-category" aria-label="Filter scan divider"></select></div><div id="scan-grid" class="scan-grid"></div></dialog>
-  <dialog id="reader" class="reader"><div class="reader-toolbar"><h2 id="reader-title"></h2><button id="reader-flip">↻ Other side</button><button id="reader-rotate" aria-label="Rotate displayed scan">↻ Rotate</button><button id="reader-zoom">+ Zoom</button><button class="close-button" data-close="reader" aria-label="Close enlarged recipe">✕</button></div><div id="reader-content" class="reader-content"></div><div id="reader-text" class="reader-text"></div></dialog>
+
+  <dialog id="scan-picker" class="scan-picker">
+    <div class="dialog-top"><h2>Attach a scan</h2><button class="close-button" data-close="scan-picker" aria-label="Close">✕</button></div>
+    <p class="field-hint">The scan moves off its current card when you save.</p>
+    <div class="picker-filters"><input id="scan-search" type="search" placeholder="Title or filename" aria-label="Search scans"><select id="scan-category" aria-label="Filter by category"></select></div>
+    <div id="scan-grid" class="scan-grid"></div>
+  </dialog>
+
+  <dialog id="reader" class="reader">
+    <div class="reader-toolbar"><h2 id="reader-title"></h2><button id="reader-flip">Flip</button><button id="reader-rotate" aria-label="Rotate scan">Rotate</button><button id="reader-zoom">Zoom</button><button class="close-button" data-close="reader" aria-label="Close">✕</button></div>
+    <div id="reader-content" class="reader-content"></div>
+    <div id="reader-text" class="reader-text"></div>
+  </dialog>
 </body>
 </html>
