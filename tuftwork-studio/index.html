@@ -115,6 +115,15 @@ input[type=number]{width:100%;padding:7px 9px;border-radius:8px;border:1px solid
 .colorwell{position:relative;width:34px;height:34px;border-radius:8px;border:1px dashed var(--muted);display:grid;place-items:center;color:var(--muted);overflow:hidden;cursor:pointer}
 .colorwell input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
 
+.btn.eyedrop[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.btn:disabled{opacity:.5;cursor:default}
+.picks{display:flex;gap:8px;flex-wrap:wrap}
+.picks:empty{display:none}
+.pick{display:flex;align-items:center;gap:6px;padding:3px 8px 3px 3px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-family:var(--f-mono);font-size:12px;cursor:pointer}
+.pick i{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);display:block}
+.pick:hover{border-color:var(--danger)}
+.pick b{font-weight:400;color:var(--muted)}
+
 /* palette */
 .palette{display:grid;gap:4px}
 .prow{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px;border-radius:10px;cursor:pointer;border:1px solid transparent}
@@ -296,6 +305,16 @@ input[type=number]{width:100%;padding:7px 9px;border-radius:8px;border:1px solid
         </div>
 
         <div class="group">
+          <h3>Pick yarn colors</h3>
+          <div class="row">
+            <button class="btn small eyedrop" id="btnEyedrop" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 6.5 3 3M4 20l1.5-.5L16 9l-1-1L4.5 18.5 4 20Z"/><path d="m13 5 1.8-1.8a2.5 2.5 0 0 1 3.5 0l2.5 2.5a2.5 2.5 0 0 1 0 3.5L19 11"/></svg>Eyedropper</button>
+            <button class="btn small" id="btnPicksOnly" type="button" disabled>Use only picked</button>
+          </div>
+          <div class="picks" id="pickList"></div>
+          <p class="note" id="pickNote">Turn on the eyedropper and click colors in the image. Each pick becomes a yarn, and every pixel maps to its nearest yarn. Open slots are filled automatically.</p>
+        </div>
+
+        <div class="group">
           <h3>Palette</h3>
           <div class="palette" id="palette"></div>
           <div class="totals" id="totals"></div>
@@ -405,11 +424,11 @@ const S = {
   detail:400,
   bg:{mode:'replace', auto:true, tol:16, contiguous:true, grow:1, color:null, border:0.75, borderColor:'#22252f', showMask:false, seeds:[], strokes:[], ver:0},
   tool:'none', brush:20,
-  colors:{count:8, simplify:1, smooth:1, minDetail:0.25, overrides:[], removed:[], rate:1.0},
+  colors:{count:8, simplify:1, smooth:1, minDetail:0.25, overrides:[], removed:[], picks:[], rate:1.0},
   trace:{curves:true, eps:1.0},
   out:{fill:true, lines:true, numbers:false, scheme:'paper', lineW:1.5, grid:0, mirror:true},
   proj:{fill:false, lines:true, numbers:true, grid:false, z:1, px:0, py:0, rot:0},
-  step:1, highlight:-1, compare:false, needAuto:true, view:null,
+  step:1, highlight:-1, compare:false, needAuto:true, view:null, eyedrop:false,
 };
 const PC = {};               // pipeline cache
 let P=null, B=null, Q=null, C=null, T=null;
@@ -438,17 +457,25 @@ function shapePath(ctx, x, y, w, h, shape){
 }
 
 /* ---------------- k-means ---------------- */
-function kmeans(data, n, k, iters, seed){
-  k = Math.min(k, n);
+// k-means++ in Lab. `fixed` centers (eyedropper picks) are seeded first and never move.
+function kmeans(data, n, k, iters, seed, fixed){
+  fixed = fixed || [];
+  const nf = Math.min(fixed.length, k);
+  k = Math.max(nf, Math.min(k, n));
   const rng = mulberry32(seed), C = new Float32Array(k*3);
-  let f = Math.floor(rng()*n); C[0]=data[f*3]; C[1]=data[f*3+1]; C[2]=data[f*3+2];
   const d2 = new Float32Array(n).fill(Infinity);
-  for (let c=1;c<k;c++){
-    let sum=0; const px=C[(c-1)*3], py=C[(c-1)*3+1], pz=C[(c-1)*3+2];
+  let sum = 0;
+  const absorb = c => {
+    const px=C[c*3], py=C[c*3+1], pz=C[c*3+2]; sum=0;
     for (let i=0;i<n;i++){ const a=data[i*3]-px,b=data[i*3+1]-py,z=data[i*3+2]-pz; const d=a*a+b*b+z*z; if(d<d2[i]) d2[i]=d; sum+=d2[i]; }
-    let r=rng()*sum, pick=n-1;
-    if (sum>0){ for (let i=0;i<n;i++){ r-=d2[i]; if (r<=0){ pick=i; break; } } } else pick=Math.floor(rng()*n);
+  };
+  for (let f=0; f<nf; f++){ C[f*3]=fixed[f][0]; C[f*3+1]=fixed[f][1]; C[f*3+2]=fixed[f][2]; absorb(f); }
+  for (let c=nf; c<k; c++){
+    let pick;
+    if (c===0) pick=Math.floor(rng()*n);
+    else { let r=rng()*sum; pick=n-1; if (sum>0){ for (let i=0;i<n;i++){ r-=d2[i]; if (r<=0){ pick=i; break; } } } else pick=Math.floor(rng()*n); }
     C[c*3]=data[pick*3]; C[c*3+1]=data[pick*3+1]; C[c*3+2]=data[pick*3+2];
+    absorb(c);
   }
   const asg = new Int32Array(n).fill(-1); let sse=0;
   const sums = new Float64Array(k*3), cnt = new Int32Array(k);
@@ -460,7 +487,7 @@ function kmeans(data, n, k, iters, seed){
       if (asg[i]!==best){ asg[i]=best; changed++; }
       sse+=bd; sums[best*3]+=x; sums[best*3+1]+=y; sums[best*3+2]+=z; cnt[best]++;
     }
-    for (let c=0;c<k;c++) if (cnt[c]){ C[c*3]=sums[c*3]/cnt[c]; C[c*3+1]=sums[c*3+1]/cnt[c]; C[c*3+2]=sums[c*3+2]/cnt[c]; }
+    for (let c=nf;c<k;c++) if (cnt[c]){ C[c*3]=sums[c*3]/cnt[c]; C[c*3+1]=sums[c*3+1]/cnt[c]; C[c*3+2]=sums[c*3+2]/cnt[c]; }
     if (!changed) break;
   }
   return {C, k, sse, cnt};
@@ -650,28 +677,35 @@ function stageQuant(P, B){
   const sample = new Float32Array(ns*3);
   for (let j=0;j<ns;j++){ const p = ns===fgIdx.length ? fgIdx[j] : fgIdx[Math.floor(rng()*fgIdx.length)]; sample[j*3]=lab[p*3]; sample[j*3+1]=lab[p*3+1]; sample[j*3+2]=lab[p*3+2]; }
   if (!PC.suggest || PC.suggest.key!==B.key) PC.suggest = {key:B.key, k: ns ? suggestK(sample, ns) : 1};
-  if (S.needAuto){ S.colors.count = clamp(PC.suggest.k + extras(), 2, 16); S.needAuto=false; syncControls(); }
+  if (S.needAuto){ S.colors.count = clamp(Math.max(PC.suggest.k, S.colors.picks.length) + extras(), 2, 16); S.needAuto=false; syncControls(); }
   const kFg = Math.max(1, S.colors.count - extras());
   const borderPx = Math.round(S.bg.border * P.W / inchesW());
-  const key = B.key+'#'+[S.colors.count, borderPx, JSON.stringify(S.colors.removed)].join('|');
+  const picks = S.colors.picks.slice(0, kFg);
+  const key = B.key+'#'+[S.colors.count, borderPx, JSON.stringify(S.colors.removed), picks.map(p=>p.hex).join()].join('|');
   if (PC.quant && PC.quant.key===key) return PC.quant;
 
   const labels = new Uint8Array(N).fill(255);
   const palette=[];
-  if (ns){
-    const km = kmeans(sample, ns, kFg, 24, 7);
-    let centers=[]; for (let c=0;c<km.k;c++) if (km.cnt[c]) centers.push([km.C[c*3], km.C[c*3+1], km.C[c*3+2]]);
-    const kept = centers.filter(c => !S.colors.removed.some(r => labDist(r,c)<10));
-    if (kept.length) centers = kept;
+  if (ns || picks.length){
+    const km = ns ? kmeans(sample, ns, kFg, 24, 7, picks.map(p=>p.lab)) : {k:0, C:[], cnt:[]};
+    // picked colors are always kept; automatic ones only if they found pixels and weren't removed
+    let centers = picks.map(p=>({lab:p.lab, pick:p}));
+    for (let c=picks.length;c<km.k;c++) if (km.cnt[c]){
+      const l=[km.C[c*3], km.C[c*3+1], km.C[c*3+2]];
+      if (!S.colors.removed.some(r=>labDist(r,l)<10)) centers.push({lab:l});
+    }
+    if (!centers.length) for (let c=0;c<km.k;c++) if (km.cnt[c]) centers.push({lab:[km.C[c*3], km.C[c*3+1], km.C[c*3+2]]});
     const k=centers.length, sums=new Float64Array(k*3), cnt=new Int32Array(k), tmp=new Uint8Array(N);
     for (const i of fgIdx){
       const x=lab[i*3],y=lab[i*3+1],z=lab[i*3+2]; let best=0,bd=Infinity;
-      for (let c=0;c<k;c++){ const a=x-centers[c][0],b=y-centers[c][1],e=z-centers[c][2]; const d=a*a+b*b+e*e; if(d<bd){bd=d;best=c;} }
+      for (let c=0;c<k;c++){ const L=centers[c].lab, a=x-L[0],b=y-L[1],e=z-L[2]; const d=a*a+b*b+e*e; if(d<bd){bd=d;best=c;} }
       tmp[i]=best; cnt[best]++; sums[best*3]+=rgba[i*4]; sums[best*3+1]+=rgba[i*4+1]; sums[best*3+2]+=rgba[i*4+2];
     }
     const order = [...Array(k).keys()].filter(c=>cnt[c]).sort((a,b)=>cnt[b]-cnt[a]);
     const remap = new Uint8Array(k);
-    order.forEach((c,j)=>{ remap[c]=j; const rgb=[sums[c*3]/cnt[c], sums[c*3+1]/cnt[c], sums[c*3+2]/cnt[c]]; palette.push({role:'fg', lab:centers[c], hex:toHex(rgb)}); });
+    order.forEach((c,j)=>{ remap[c]=j; const pk=centers[c].pick;
+      const hex = pk ? pk.hex : toHex([sums[c*3]/cnt[c], sums[c*3+1]/cnt[c], sums[c*3+2]/cnt[c]]);
+      palette.push({role:'fg', lab:centers[c].lab, hex, picked:!!pk}); });
     for (const i of fgIdx) labels[i] = remap[tmp[i]];
   }
   if (mode==='replace'){
@@ -1060,7 +1094,8 @@ function drawDesignView(){
   const v=workView(), o4=S.step===4;
   const fill = o4 ? S.out.fill : true;
   drawDesign(ctx, {s:v.s, ox:v.ox, oy:v.oy, mirror:o4&&S.out.mirror, fill, lines:o4&&S.out.lines, numbers:o4&&S.out.numbers,
-    scheme:S.out.scheme, paperBg:true, lineW:S.out.lineW, grid:o4?gridInches():0, highlight:S.highlight, compare:S.compare});
+    scheme:S.out.scheme, paperBg:true, lineW:S.out.lineW, grid:o4?gridInches():0, highlight:S.highlight, compare:S.compare || (S.step===3 && S.eyedrop)});
+  if (S.step===3 && S.eyedrop) drawLoupe();
 }
 const gridInches = () => S.out.grid ? (S.rug.unit==='in' ? S.out.grid : S.out.grid/2.54) : 0;
 
@@ -1088,7 +1123,7 @@ function updateStatus(){
   $('#btnFitView').hidden = !(S.step>1 && S.view && P && S.view.key===P.W+'x'+P.H);
   const hints={1:'Drag the frame · drag a corner or scroll to resize',
     2:{none:'Scroll to zoom · drag to pan', pick:'Click a background area to add it', erase:'Paint over areas to remove', restore:'Paint over areas to keep'}[S.tool],
-    3:'Click an area to spotlight its yarn · scroll to zoom', 4:'Scroll to zoom · drag to pan · click an area to spotlight it'};
+    3: S.eyedrop ? 'Eyedropper: click a color to add it as a yarn · Esc to finish' : 'Click an area to spotlight its yarn · scroll to zoom', 4:'Scroll to zoom · drag to pan · click an area to spotlight it'};
   $('#hint').textContent=hints[S.step];
 }
 
@@ -1103,7 +1138,7 @@ function buildPalette(){
     areaSum+=sqin; yarnSum+=grams;
     const hex=dispHex(i), row=document.createElement('div');
     row.className='prow'+(S.highlight===i?' on':''); row.dataset.i=i;
-    const role = e.role==='bg' ? 'Background' : e.role==='border' ? 'Border' : '';
+    const role = e.role==='bg' ? 'Background' : e.role==='border' ? 'Border' : e.picked ? 'Picked' : '';
     const fg = lum(hexRgb(hex))>0.3 ? '#111' : '#fff';
     row.innerHTML = `<label class="psw" style="background:${hex};color:${fg}" title="Change yarn color">${i+1}<input type="color" value="${hex}" aria-label="Yarn ${i+1} color"></label>
       <div class="pmeta"><div class="t"><span class="hx">${hex.toUpperCase()}</span>${role?`<em>${role}</em>`:''}</div><div class="bar"><i style="width:${(cnt/total*100).toFixed(1)}%;background:${hex}"></i></div></div>
@@ -1113,7 +1148,8 @@ function buildPalette(){
     inp.addEventListener('click', ev=>ev.stopPropagation());
     row.addEventListener('click', ev=>{ if (ev.target.closest('[data-rm]')) return; S.highlight = S.highlight===i ? -1 : i; markRows(); schedule(); });
     const rm=row.querySelector('[data-rm]');
-    if (rm) rm.addEventListener('click', ()=>{ S.colors.removed.push(e.lab); S.highlight=-1; toast(`Removed yarn ${i+1}; its areas now use the nearest color`); schedule(); });
+    if (rm && e.picked) rm.addEventListener('click', ()=>{ const k=S.colors.picks.findIndex(p=>p.hex===e.hex); if (k>=0) removePick(k); S.highlight=-1; toast(`Removed picked yarn ${e.hex.toUpperCase()}`); });
+    else if (rm) rm.addEventListener('click', ()=>{ S.colors.removed.push(e.lab); S.highlight=-1; toast(`Removed yarn ${i+1}; its areas now use the nearest color`); schedule(); });
     el.appendChild(row);
   });
   $('#totals').innerHTML = `<span>Total</span><span>${unitIn ? (areaSum/144).toFixed(2)+' ft²' : (areaSum*0.00064516).toFixed(3)+' m²'} · ${unitIn ? (yarnSum/453.6).toFixed(2)+' lb' : (yarnSum/1000).toFixed(2)+' kg'}</span>`;
@@ -1225,12 +1261,93 @@ function syncBgSwatches(){ $('#bgSwatches')._sync(); $('#borderSwatches')._sync(
 let pbT=0; function buildPaletteSoon(){ clearTimeout(pbT); pbT=setTimeout(()=>{ if (Q && C) buildPalette(); }, 60); }
 
 // step 3
-bindRange('count', S.colors, 'count', v=>String(v), ()=>{ S.highlight=-1; schedule(); });
+bindRange('count', S.colors, 'count', v=>String(v), ()=>{
+  const min=S.colors.picks.length+extras();
+  if (S.colors.count<min){ S.colors.count=min; ctrls.count(); toast(`Keeping room for your ${S.colors.picks.length} picked color${S.colors.picks.length>1?'s':''}`); }
+  S.highlight=-1; schedule();
+});
 bindRange('simplify', S.colors, 'simplify', v=> v ? `${v} pass${v>1?'es':''}` : 'off');
 bindRange('smooth', S.colors, 'smooth', v=> v ? `${v} pass${v>1?'es':''}` : 'off');
 bindRange('minDetail', S.colors, 'minDetail', v=> v ? `${v.toFixed(2)} in · ${Math.round(v*25.4)} mm` : 'off');
 $('#btnAuto').addEventListener('click',()=>{ S.needAuto=true; PC.quant=null; schedule(); setTimeout(()=>toast(`Set to ${S.colors.count} yarn colors`), 50); });
 $('#restoreColors').addEventListener('click',()=>{ S.colors.removed=[]; schedule(); });
+
+// eyedropper
+function setEyedrop(on){
+  S.eyedrop=on; $('#btnEyedrop').setAttribute('aria-pressed', String(on));
+  cv.style.cursor = on ? 'crosshair' : '';
+  if (on){ S.highlight=-1; markRows(); }
+  schedule();
+}
+$('#btnEyedrop').addEventListener('click',()=>setEyedrop(!S.eyedrop));
+$('#btnPicksOnly').addEventListener('click',()=>{
+  const n=S.colors.picks.length; if (!n) return;
+  S.colors.count=clamp(n+extras(), 2, 16); S.colors.removed=[]; ctrls.count(); setEyedrop(false);
+  toast(`Palette set to your ${n} picked color${n>1?'s':''}`);
+});
+function samplePixel(p){
+  const v=workView(), x=Math.floor((p.x-v.ox)/v.s), y=Math.floor((p.y-v.oy)/v.s);
+  if (x<0||y<0||x>=P.W||y>=P.H || !P.inside[y*P.W+x]) return null;
+  let r=0,g=0,b=0,n=0;
+  for (let dy=-1;dy<=1;dy++) for (let dx=-1;dx<=1;dx++){
+    const xx=x+dx, yy=y+dy; if (xx<0||yy<0||xx>=P.W||yy>=P.H) continue;
+    const o=(yy*P.W+xx)*4; if (P.rgba[o+3]<128) continue; r+=P.rgba[o]; g+=P.rgba[o+1]; b+=P.rgba[o+2]; n++;
+  }
+  if (!n) return null;
+  const rgb=[r/n,g/n,b/n].map(Math.round);
+  return {x, y, rgb, hex:toHex(rgb), lab:labOf(rgb[0],rgb[1],rgb[2]), bg:!!B.mask[y*P.W+x]};
+}
+function addPick(p){
+  const s=samplePixel(p); if (!s) return;
+  if (s.bg && S.bg.mode!=='keep'){ toast('That spot is background. Change the background yarn in step 2.'); return; }
+  const near=S.colors.picks.find(k=>labDist(k.lab,s.lab)<4);
+  if (near){ toast(`Already picked ${near.hex.toUpperCase()}`); return; }
+  if (S.colors.picks.length+extras()>=16){ toast('16 yarns is the limit'); return; }
+  S.colors.picks.push({lab:s.lab, hex:s.hex});
+  S.colors.removed=S.colors.removed.filter(r=>labDist(r,s.lab)>=10);
+  const min=S.colors.picks.length+extras();
+  if (S.colors.count<min){ S.colors.count=min; ctrls.count(); }
+  syncPicks(); schedule();
+}
+function removePick(i){
+  S.colors.picks.splice(i,1);
+  S.colors.count=clamp(S.colors.count-1, Math.max(2, S.colors.picks.length+extras()), 16); ctrls.count();
+  syncPicks(); schedule();
+}
+function syncPicks(){
+  const el=$('#pickList'); el.innerHTML='';
+  S.colors.picks.forEach((k,i)=>{
+    const b=document.createElement('button'); b.type='button'; b.className='pick'; b.title='Remove this pick';
+    b.innerHTML=`<i style="background:${k.hex}"></i>${k.hex.toUpperCase()} <b>×</b>`;
+    b.addEventListener('click',()=>removePick(i)); el.appendChild(b);
+  });
+  const n=S.colors.picks.length;
+  $('#btnPicksOnly').disabled=!n;
+  $('#btnPicksOnly').textContent = n ? `Use only these ${n}` : 'Use only picked';
+}
+function drawLoupe(){
+  if (!S.hover) return;
+  const v=workView(), x=Math.floor((S.hover.x-v.ox)/v.s), y=Math.floor((S.hover.y-v.oy)/v.s);
+  if (x<0||y<0||x>=P.W||y>=P.H) return;
+  const s=samplePixel(S.hover), R=9, Z=11, size=(2*R+1)*Z/2|0;
+  let lx=S.hover.x+24, ly=S.hover.y-size-24;
+  if (lx+size>vpW-8) lx=S.hover.x-size-24;
+  if (ly<8) ly=S.hover.y+24;
+  ctx.save();
+  ctx.fillStyle='rgba(16,18,28,.9)'; ctx.beginPath(); ctx.roundRect ? ctx.roundRect(lx-4,ly-4,size+8,size+34,10) : ctx.rect(lx-4,ly-4,size+8,size+34); ctx.fill();
+  ctx.beginPath(); ctx.rect(lx,ly,size,size); ctx.clip();
+  ctx.imageSmoothingEnabled=false;
+  const k=size/(2*R+1);
+  ctx.drawImage(P.orig, x-R, y-R, 2*R+1, 2*R+1, lx, ly, size, size);
+  ctx.strokeStyle='#ffffff'; ctx.lineWidth=2; ctx.strokeRect(lx+(R-1)*k, ly+(R-1)*k, 3*k, 3*k);
+  ctx.restore();
+  if (s){
+    ctx.fillStyle=s.hex; ctx.fillRect(lx, ly+size+6, 18, 18);
+    ctx.strokeStyle='rgba(255,255,255,.6)'; ctx.lineWidth=1; ctx.strokeRect(lx+.5, ly+size+6.5, 17, 17);
+    ctx.fillStyle='#ffffff'; ctx.font='500 12px "IBM Plex Mono", Consolas, monospace'; ctx.textBaseline='middle';
+    ctx.fillText(s.bg && S.bg.mode!=='keep' ? 'background' : s.hex.toUpperCase(), lx+26, ly+size+15);
+  }
+}
 const rateEl=$('#yarnRate');
 function syncRate(){ const inch=S.rug.unit==='in'; $('#yarnRateLbl').textContent = inch ? 'Yarn rate, oz per ft²' : 'Yarn rate, kg per m²'; rateEl.value = inch ? (S.colors.rate*3.2774).toFixed(1) : S.colors.rate.toFixed(2); }
 rateEl.addEventListener('change',()=>{ const v=Math.max(0.05, +rateEl.value||1); S.colors.rate = S.rug.unit==='in' ? v/3.2774 : v; if (Q) buildPalette(); });
@@ -1254,6 +1371,7 @@ function syncAll(){ syncControls(); syncDims(); syncFrame(); syncBgGroups(); syn
 
 /* ---------------- steps ---------------- */
 function setStep(n){
+  if (n!==3 && S.eyedrop) setEyedrop(false);
   S.step=n; S.compare=false;
   $$('.step').forEach(b=>{ const on=+b.dataset.step===n; b.setAttribute('aria-selected', String(on)); if (on){ const nav=b.parentElement; nav.scrollTo({left: b.offsetLeft - (nav.clientWidth-b.offsetWidth)/2, behavior:'smooth'}); } });
   $$('.pane').forEach(p=>p.hidden = +p.dataset.pane!==n);
@@ -1277,7 +1395,7 @@ function rotate(dir){
 }
 function setSource(c, isSample){
   S.src=c; S.srcId++; S.isSample=isSample; clearEdits(); S.bg.color=null;
-  S.colors.overrides=[]; S.colors.removed=[]; S.needAuto=true; S.highlight=-1;
+  S.colors.overrides=[]; S.colors.removed=[]; S.colors.picks=[]; syncPicks(); S.needAuto=true; S.highlight=-1;
   fitCrop('fill'); $('#sampleChip').hidden=!isSample; syncFrame(); schedule();
 }
 async function loadFile(f){
@@ -1345,11 +1463,12 @@ cv.addEventListener('pointerdown', e=>{
   if (S.step===2 && S.tool==='pick'){
     const [sx,sy]=workToSrc(p,v); S.bg.seeds.push([sx,sy]); S.editLog.push('seeds'); bgChange(); return;
   }
+  if (S.step===3 && S.eyedrop){ S.hover=p; addPick(p); return; }
   drag={mode:'pan', p, v:{...v}, moved:false};
 });
 cv.addEventListener('pointermove', e=>{
   const p=pt(e);
-  if (S.step===2){ S.hover=p; if (!drag) schedule(); }
+  if (S.step===2 || (S.step===3 && S.eyedrop)){ S.hover=p; if (!drag) schedule(); }
   if (!drag) return;
   if (drag.mode==='move'){
     const L=S.cropLayout; S.crop.cx=clamp(drag.cx+(p.x-drag.p.x)/L.s, 0, S.src.width); S.crop.cy=clamp(drag.cy+(p.y-drag.p.y)/L.s, 0, S.src.height); schedule();
@@ -1376,7 +1495,8 @@ const endDrag = e=>{
 };
 cv.addEventListener('pointerup', endDrag);
 cv.addEventListener('pointercancel', ()=>{ drag=null; S.cropLayout=null; });
-cv.addEventListener('pointerleave', ()=>{ S.hover=null; if (S.step===2) schedule(); });
+cv.addEventListener('pointerleave', ()=>{ S.hover=null; if (S.step===2 || S.eyedrop) schedule(); });
+document.addEventListener('keydown', e=>{ if (e.key==='Escape' && S.eyedrop && $('#proj').hidden) setEyedrop(false); });
 cv.addEventListener('wheel', e=>{
   if (!S.src) return; e.preventDefault();
   const f=Math.exp(-e.deltaY*0.0015);
