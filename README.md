@@ -10,6 +10,7 @@ Static site served by GitHub Pages at <https://jackbron.github.io>.
 | `line-studio/index.html` | Line Studio — single-file cooking-mode app. Deployed copy. |
 | `protoboard-studio/` | Protoboard Studio — stripboard layout designer. Deployed copy. |
 | `christmas/` | Christmas party RSVP, potluck and Secret Santa. Static page plus a Cloudflare Worker in `christmas/worker/`. |
+| `glowline-studio/` | Glowline Studio — faux neon sign / routing-channel designer. Web port of the PySide6 desktop app; `hershey-fonts.js` is its font data. |
 | `recipes/` | The Recipe Box — scanned recipe cards with a rotating viewer, front/back flipping, search, and a local catalog editor. See `recipes/README.md`. |
 
 Nothing here is built. Every page is hand-written HTML/CSS/JS served as-is, so
@@ -52,6 +53,7 @@ stranded one level deep. The markup is a small inline house glyph plus an
 | `choicer-party/test/` | `.bar-right`, beside "Back to the booth" | `../../` |
 | `christmas/` | `.hero-top`, top right of the green header | `../` |
 | `christmas/admin/` | `.hero-top`, after Sign out | `../../` |
+| `glowline-studio/` | header, last item after Export | `../` |
 
 The icon is inline SVG rather than a glyph or a font so it renders identically
 everywhere. Two of these apps are deployed copies — see the sections below — so
@@ -116,6 +118,72 @@ cp -r <source>/index.html <source>/css <source>/js <source>/parts protoboard-stu
 
 Its `localStorage` keys are all namespaced `pbstudio.*`, so they do not collide
 with the other apps now sharing the `jackbron.github.io` origin.
+
+## Glowline Studio (`glowline-studio/`)
+
+A browser port of `glowline_studio_V2p1.py` (PySide6 + numpy + ezdxf), kept
+outside this repo. This is not a deployed copy: the web version is its own
+source of truth and is edited in place. Two files:
+
+- `index.html` holds the whole app.
+- `hershey-fonts.js` is the public-domain Hershey stroke data for the text
+  tool. It is loaded lazily the first time someone adds text. It was generated
+  from the `Hershey-Fonts` pip package. Each glyph is the package's own encoding
+  (`chr(v+82)` pairs, `" R"` lifts the pen) behind a left/right side pair.
+
+The geometry (centripetal Catmull-Rom, 0.5 mm arc-length resampling,
+3-point curvature, masked Laplacian fairing to the minimum bend radius, channel
+offsets) is a line-for-line port. On the same control points it reproduces the
+desktop app's lengths to 0.01 mm and its sample counts exactly. Projects use the
+desktop app's `.glowline.json` schema (scene in mm, y down), so files open in
+either app. The web version adds `data_url` to embed the reference image and a
+few extra settings keys, and the desktop app ignores both.
+
+Changes from the desktop app:
+
+- **Clearance check.** Flags channels that cross, or that run side by side with
+  less than the minimum wall between them. Joints don't count: a stroke ending
+  into another (T), strokes meeting at an angle (V), a letter whose ends meet
+  (o).
+- **Trace.** Area-averaged downscale, Otsu "Auto" threshold, transparent pixels
+  read as background, corner spurs pruned, and strokes joined straight through
+  junctions, so a T traces as two paths, not three.
+- **Fixes.** A bend crossing a closed loop's seam is counted once, not twice.
+  Double-click insertion picks the segment from the drawn curve. Keyboard
+  shortcuts no longer fire while you type in a field. Text strokes whose ends
+  meet become closed loops.
+- **Additions.** Click the first point to close a loop while drawing.
+  Width/colour edits apply to every selected path. Arrow-key nudging. Autosave
+  (`glowline.autosave.v1` in localStorage). Real-size SVG cut file next to DXF
+  and PNG. The length report adds feed allowance, cut-increment rounding, a
+  power estimate and CSV.
+- **Straighten** (S) has three modes: nearly-straight runs within a tolerance
+  (cleans up traced wobble but keeps curves), every segment, and end to end.
+  Each run is fitted by least squares. Points at a run's end that already bend
+  toward the next curve are handed back to that curve. The run becomes two
+  points joined by a *straight segment*: the path's `straight` array lists
+  segment indices (point `i` to `i+1`; on a loop the last index is the closing
+  segment). The spline draws those as lines and starts the curve beside each
+  one along the line's direction. That pinned-tangent segment is the same
+  centripetal segment, written in Hermite form. The result is a clean line
+  into a curve, which plain Catmull-Rom can't do: its tangent at the line's
+  last point always tilts toward the curve, so the line dipped the other way
+  just before the junction. Corners between two lines are left sharp for the
+  fairing to round. Inserting a point on a straight segment keeps it on the
+  line, and running Straighten again changes nothing. The desktop app ignores
+  `straight`, so it draws those segments as ordinary curves.
+- **Scaling**: the selection box has corner and edge handles (Shift frees the
+  proportions, Alt scales from the center), and the panel takes typed W x H.
+  Only control points scale, so tube width and bend radius stay physical. The
+  typed size is the outline size, solved on the centerlines so the tube's own
+  width is accounted for.
+- **Font labels** now say which Hershey fonts are single-stroke. `scriptc`,
+  `futuram` and `timesr` draw thick parts as two parallel lines, so each
+  becomes two tubes.
+
+DXF is written by hand as R12 (`AC1009`, `POLYLINE`/`VERTEX`) with
+`$INSUNITS = 4`. The layers match the desktop app: `CHANNEL_<w>MM`,
+`CENTERLINE_<w>MM` and `BLANK`. Y is flipped to DXF's y-up.
 
 ## Choicer Party (`choicer-party/`)
 
